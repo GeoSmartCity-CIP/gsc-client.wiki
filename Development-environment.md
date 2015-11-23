@@ -34,5 +34,6 @@ Clone the gsc-client repository. Go to your local file folder where you have the
     npm install grunt-contrib-uglify --save-dev
     npm install grunt-contrib-nodeunit --save-dev
     npm install grunt-contrib-jshint --save-dev
+    npm install grunt-contrib-jscs --save-dev
     npm install grunt-contrib-watch --save-dev
     npm install grunt-jsdoc --save-dev
