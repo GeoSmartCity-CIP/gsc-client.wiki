@@ -2,7 +2,7 @@ GSC-client wiki.
 
 ## Developer info
 * [Contributing to GSC-client](../wiki/Contributing)
-* [Setting up the development environment](../wiki/dev-environment)
+* [Setting up the development environment](../wiki/Development-environment)
 
 ## Organization info
 * [List of tasks and responsible partners](../wiki/List-of-tasks-and-responsible-partner)
