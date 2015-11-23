@@ -1,7 +1,8 @@
 GSC-client wiki.
 
 ## Developer info
-in progress ...
+* [Contributing to GSC-client](../wiki/Contributing)
+* [Setting up the development environment](../wiki/dev-environment)
 
 ## Organization info
 * [List of tasks and responsible partners](../wiki/List-of-tasks-and-responsible-partner)
