@@ -16,7 +16,7 @@ To check for any bugs write
 
 To check for styling errors write
 
-   grunt jscs
+    grunt jscs
 
 
 ## Text editor
