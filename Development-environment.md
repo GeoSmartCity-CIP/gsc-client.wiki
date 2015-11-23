@@ -19,7 +19,7 @@ You can see all configs with `git config --list`
 ## Install and setup your favorite editor
 Sublime is recommended, but any editor that support our coding style will do. 
 
-_Configure your client to use four spaces for indentation - NO tabulators!_
+_Configure your client to use two spaces for indentation - NO tabulators!_
 
 ## Install node.js
 Node.js is supported on all relevant platform. See https://nodejs.org/en/.
