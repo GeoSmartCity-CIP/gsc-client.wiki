@@ -30,6 +30,7 @@ Clone the gsc-client repository. Go to your local file folder where you have the
     npm update -g npm
 
     npm install -g grunt
+    npm install -g grunt-cli
     npm install grunt-contrib-concat --save-dev
     npm install grunt-contrib-uglify --save-dev
     npm install grunt-contrib-nodeunit --save-dev
