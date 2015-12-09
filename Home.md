@@ -1,6 +1,7 @@
 GSC-client wiki.
 
 ## Developer info
+* [Git Workflow](../wiki/git-workflow)
 * [Contributing to GSC-client](../wiki/Contributing)
 * [Setting up the development environment](../wiki/Development-environment)
 
