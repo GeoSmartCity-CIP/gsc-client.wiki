@@ -47,3 +47,14 @@
 
 # Action Items
 * AVINET will put geodamin on GitHub.
+
+## GEOBID
+### Participants
+* Roman
+* Adam
+
+# Items
+* GEOBID configured SW necessary to develop client-library
+
+# Action Items
+* Clarify relationship macrofunctions to pilots
