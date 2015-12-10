@@ -1,5 +1,3 @@
-# December 10
-
 ## MUNICIPIA
 ### Participants
 Roman
