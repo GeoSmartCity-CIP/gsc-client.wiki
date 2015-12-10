@@ -43,6 +43,7 @@
 
 # Items
 * AVINET focuses mainly on WP4 (metadata administrator setup).
+* Eirik provided an example of client-library from other project: https://github.com/SDI4Apps/s4a.js
 
 # Action Items
 * AVINET will put geodamin on GitHub.
