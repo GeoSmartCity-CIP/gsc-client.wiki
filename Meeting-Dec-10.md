@@ -1,7 +1,7 @@
 ## MUNICIPIA
 ### Participants
-*Roman
-*Joao
+* Roman
+* Joao
 
 ### Items
 * Roman informed about current state of crowd-sourcing, both server and client
@@ -13,8 +13,8 @@
 
 ## SINERGIS
 ### Participants
-*Roman
-*Gianni
+* Roman
+* Gianni
 
 ### Items
 * SINERGIS is at the moment working mainly on WP4 and WP6.
