@@ -35,3 +35,14 @@
 
 # Action Items
 * Roman will organize a webex meeting on December 21.
+
+## AVINET
+### Participants
+* Roman
+* Eirik
+
+# Items
+* AVINET focuses mainly on WP4 (metadata administrator setup).
+
+# Action Items
+* AVINET will put geodamin on GitHub.
