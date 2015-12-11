@@ -57,4 +57,4 @@
 * GEOBID configured SW necessary to develop client-library
 
 # Action Items
-* Clarify relationship macrofunctions to pilots
+* Clarify relationship of macrofunctions to pilots
