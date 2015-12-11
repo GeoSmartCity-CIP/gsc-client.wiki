@@ -18,6 +18,9 @@
 
 ### Items
 * SINERGIS is at the moment working mainly on WP4 and WP6.
+* Gianni suggests to provide a set of tools that can show how each javascript object works: [http://sit.comune.catania.gov.it/mapwork-api/](http://sit.comune.catania.gov.it/mapwork-api/). Every js class have is own “example” (se for example http://sit.comune.catania.gov.it/mapwork-api/examples/geocodingMapwork.html), a simil “jdoc” documentation and a unit test.
+* Piergiorgio has another another example of API js framework developed by Sinergis years ago in Regione Sardegna (extending OL):
+[http://webgis.regione.sardegna.it/manuali/roja/index.php?cat=9v](http://webgis.regione.sardegna.it/manuali/roja/index.php?cat=9v).
 
 ### Action Items
 * Gianni will check with Piergiorgio what particular macrofunctionality should precisely do.
