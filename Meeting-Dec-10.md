@@ -21,7 +21,7 @@
 
 ### Action Items
 * Gianni will check with Piergiorgio what particular macrofunctionality should precisely do.
-* Roman will create issues in GitHub to be clear who is responsible for what part of clinet-library.
+* INGR will create issues in GitHub to be clear who is responsible for what part of clinet-library.
 
 
 ## VMM
@@ -34,7 +34,7 @@
 * Stefaan and Katia remined opportunity to meet geoadmin developers on December 21.
 
 # Action Items
-* Roman will organize a webex meeting on December 21.
+* INGR in collaboration with VMM will organize a webex meeting on December 21.
 
 ## AVINET
 ### Participants
