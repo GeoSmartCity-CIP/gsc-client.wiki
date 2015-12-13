@@ -11,7 +11,7 @@
 
         <tr>
             <td>1</rd>
-            <td><a href="#">View/browse map</a></td>
+            <td><a href="view-browse-map">View/browse map</a></td>
             <td>common</td>
             <td>SINERGIS</td>
             <td></td>
