@@ -11,15 +11,25 @@ Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.co
 
 ## MUNICIPIA
 ### Participants
+* 
+* 
 
 ## SINERGIS
 ### Participants
+* 
+* 
 
 ## VMM
 ### Participants
+* 
+* 
 
 ## AVINET
 ### Participants
+* 
+* 
 
 ## GEOBID
 ### Participants
+* 
+* 
