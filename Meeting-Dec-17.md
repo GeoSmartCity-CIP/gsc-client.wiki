@@ -7,3 +7,19 @@ Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.co
 | VMM           | 11:00         |
 | AVINET        | 12:00         |
 | GEOBID        | 13:00         |
+
+
+## MUNICIPIA
+### Participants
+
+## SINERGIS
+### Participants
+
+## VMM
+### Participants
+
+## AVINET
+### Participants
+
+## GEOBID
+### Participants
