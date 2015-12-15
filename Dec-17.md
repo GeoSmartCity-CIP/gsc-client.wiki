@@ -1,1 +1,11 @@
-December 17
+## Meetings on December 17
+
+Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.com/intergraph/j.php?MTID=m9290887e0cd5f86487d8986643c14535) on your time.
+
+| company       | time (CET)    |
+| ------------- | ------------- |
+| MUNICIPIA     | 09:15         |
+| SINERGIS      | 10:00         |
+| VMM           | 11:00         |
+| AVINET        | 12:00         |
+| GEOBID        | 13:00         |
