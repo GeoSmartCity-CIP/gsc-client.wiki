@@ -1,4 +1,4 @@
-Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.com/intergraph/j.php?MTID=m9290887e0cd5f86487d8986643c14535) on your time.
+Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.com/intergraph/j.php?MTID=m9290887e0cd5f86487d8986643c14535) when it's your time.
 
 | company       | time (CET)    |
 | ------------- | ------------- |
