@@ -24,7 +24,7 @@
 
 ### Action Items
 * Gianni will check with Piergiorgio what particular macrofunctionality should precisely do.
-* INGR will create issues in GitHub to be clear who is responsible for what part of clinet-library.
+* INGR will create issues in GitHub to be clear who is responsible for what part of client-library.
 
 
 ## VMM
