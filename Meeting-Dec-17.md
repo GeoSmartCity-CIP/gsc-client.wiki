@@ -6,7 +6,7 @@ Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.co
 | VMM           | 11:00         |
 | AVINET        | 12:00         |
 | GEOBID        | 13:00         |
-| MUNICIPIA     | 14:00         |
+| MUNICIPIA     | 09:15 on 17.12. a then 14:00         |
 
 ## MUNICIPIA
 ### Participants
