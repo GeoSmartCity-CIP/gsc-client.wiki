@@ -2,12 +2,11 @@ Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.co
 
 | company       | time (CET)    |
 | ------------- | ------------- |
-| MUNICIPIA     | 09:15         |
 | SINERGIS      | 10:00         |
 | VMM           | 11:00         |
 | AVINET        | 12:00         |
 | GEOBID        | 13:00         |
-
+| MUNICIPIA     | 14:00         |
 
 ## MUNICIPIA
 ### Participants
