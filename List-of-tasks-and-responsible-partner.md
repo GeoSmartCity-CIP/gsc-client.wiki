@@ -180,3 +180,27 @@
         </tr>
     </tbody>
 </table>
+
+# How are macrofunctions used in the pilots
+
+| macrofunction                | Reggio | Turku | Maroussi | Girona | Flanders | Oerias | SUM  |
+| -------------                | ------ | ----- | -------- | ------ | ---------| ------ | ---- |
+| View/browse map              |     1  |   1   |     1    |    1   |     1    |    1   |   6  |
+| Accessible map               |        |       |     1    |        |          |        |   1  |
+| Filter on attributes         |     1  |   1   |     1    |        |          |        |   3  |
+| Info on feature              |     1  |       |     1    |        |          |    1   |   3  |
+| Dashboard / stats            |     1  |       |     1    |        |          |    1   |   3  |
+| Report                       |     1  |       |     1    |        |          |    1   |   2  |
+| Self registration            |        |   1   |     1    |        |          |        |   2  |
+| Authentication               |        |   1   |     1    |    1   |     1    |    1   |   5  |
+| Form data entry              |        |   1   |     1    |        |     1    |    1   |   4  |
+| Edit features                |        |       |     1    |    1   |          |    1   |   2  |
+| Geocoding locate             |        |   1   |     1    |    1   |    1     |    1   |   5  |
+| View routing planner results |        |   1   |          |    1   |          |        |   2  |
+| Save my route                |        |   1   |          |    1   |          |        |   2  |
+| Add save my location         |        |       |          |        |          |    1   |   1  |
+| Comment geo feature          |        |       |     1    |    1   |     1    |        |   3  |
+| Multilingual                 |        |   1   |     1    |        |          |        |   2  |
+| Download data file           |        |       |     1    |        |          |        |   1  |
+| Upload data file             |        |       |          |        |          |   1    |   1  |
+| Workflow alert/event         |        |       |          |        |    1     |   1    |   2  |
