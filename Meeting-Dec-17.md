@@ -41,8 +41,14 @@ AVINET will provide an ```html``` page, where the examples of functionalities wi
 
 ## GEOBID
 ### Participants
-* 
-* 
+* Filip
+* Adam
+
+### Items
+There is no description of needed pilot functionality. 
+We have no contacts (skype, email) for developers.
+
+### Items
 
 ## MUNICIPIA
 ### Participants
