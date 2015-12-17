@@ -37,7 +37,7 @@ Intergraph will establish extra meeting about geoadmin in the begining of januar
 GSC.js should be independent as much as possible. But on the other hand we need some dependecies for example OL3, jquery, bootstrap ...  
 
 ### Action Items
-AVINET will provide an ```html``` page, where the examples of functionalities will be places. AVINET will also provide first examples.  
+AVINET will provide an ```html``` page, where the examples of functionalities will be placed. AVINET will also provide first examples.  
 
 ## GEOBID
 ### Participants
