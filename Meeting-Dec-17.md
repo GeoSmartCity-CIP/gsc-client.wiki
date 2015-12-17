@@ -45,13 +45,18 @@ AVINET will provide an ```html``` page, where the examples of functionalities wi
 * Adam
 
 ### Items
+
 There is no description of needed pilot functionality. 
 We have no contacts (skype, email) for developers.
 
-### Items
+### Action Items
+GEOBID will provide first description (the smaller task) of Ruda Slaska pilot on some GitHUB page. And each partner will contribute in the same way.
+
+Intergraph cz will collect contacts from people which are involved.  
 
 ## MUNICIPIA
 ### Participants
+
 * Filip
-* 
+* Nelson
 ### Items
