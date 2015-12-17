@@ -18,8 +18,13 @@ We discussed about the provided examples. By Gianni [http://sit.comune.catania.g
 
 ## VMM
 ### Participants
-* 
-* 
+* Filip
+* Stefaan
+* Katia
+
+### Items
+We agreed there is a need to describe macrofunctionalities for both underground and greenenergy scenarios.
+
 
 ## AVINET
 ### Participants
