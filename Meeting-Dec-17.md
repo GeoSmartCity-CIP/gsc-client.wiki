@@ -12,8 +12,9 @@ Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.co
 ### Participants
 * Filip
 * Gianni
+
 ### Items
-We discused about the provided examples. By Gianni [http://sit.comune.catania.gov.it/mapwork-api/](http://sit.comune.catania.gov.it/mapwork-api/) and by Eirik [https://github.com/SDI4Apps/s4a.js](https://github.com/SDI4Apps/s4a.js).
+We discussed about the provided examples. By Gianni [http://sit.comune.catania.gov.it/mapwork-api/](http://sit.comune.catania.gov.it/mapwork-api/) and by Eirik [https://github.com/SDI4Apps/s4a.js](https://github.com/SDI4Apps/s4a.js). We will discuss it together with Eirik. 
 
 ## VMM
 ### Participants
