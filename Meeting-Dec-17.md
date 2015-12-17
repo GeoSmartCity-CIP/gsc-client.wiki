@@ -59,4 +59,6 @@ Intergraph cz will collect contacts from people which are involved.
 
 * Filip
 * Nelson
+
 ### Items
+We informed each other about the situation about crowdsourcing.
