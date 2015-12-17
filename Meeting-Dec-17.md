@@ -6,17 +6,14 @@ Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.co
 | VMM           | 11:00         |
 | AVINET        | 12:00         |
 | GEOBID        | 13:00         |
-| MUNICIPIA     | 13:30        |
-
-## MUNICIPIA
-### Participants
-* 
-* 
+| MUNICIPIA     | 13:30         |
 
 ## SINERGIS
 ### Participants
-* 
-* 
+* Filip
+* Gianni
+### Items
+We discused about the provided examples. By Gianni [http://sit.comune.catania.gov.it/mapwork-api/](http://sit.comune.catania.gov.it/mapwork-api/) and by Eirik [https://github.com/SDI4Apps/s4a.js](https://github.com/SDI4Apps/s4a.js).
 
 ## VMM
 ### Participants
@@ -32,3 +29,9 @@ Please follow this link and join [the WEBEX MEETING](https://intergraph.webex.co
 ### Participants
 * 
 * 
+
+## MUNICIPIA
+### Participants
+* Filip
+* 
+### Items
