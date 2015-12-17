@@ -23,7 +23,8 @@ We discussed about the provided examples. By Gianni [http://sit.comune.catania.g
 * Katia
 
 ### Items
-We agreed there is a need to describe macrofunctionalities for both underground and greenenergy scenarios.
+We agreed there is a need to describe macrofunctionalities for both underground and greenenergy scenarios. 
+Intergraph will establish extra meeting about geoadmin in the begining of january.
 
 
 ## AVINET
