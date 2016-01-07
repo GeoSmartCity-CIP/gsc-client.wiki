@@ -23,6 +23,7 @@ We were informed about tracing application on sever side. Stefaan will provide i
 * Filip
 * Roman
 * Eirick
+
 ### Items
 We discussed about example of code (https://github.com/GeoSmartCity-CIP/gsc-client/tree/feature/workflow-alert-event)[workflow-alert-event]. AVINET was mainly focused on metadata.
 
