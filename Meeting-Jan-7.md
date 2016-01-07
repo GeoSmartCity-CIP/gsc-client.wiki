@@ -11,18 +11,18 @@ Out of office.
 
 ## VMM
 ### Participants
-*Filip
-*Roman
-*Kathia
-*Stefaan
+* Filip
+* Roman
+* Kathia
+* Stefaan
 
 ### Items
 We were informed about tracing application on sever side. Stefaan will provide information about avaibility of geoadmin gurus and INTERGRAPH will establish special meeting. 
 ## AVINET
 ### Participants
-*Filip
-*Roman
-*Eirick
+* Filip
+* Roman
+* Eirick
 ### Items
 We discussed about example of code (https://github.com/GeoSmartCity-CIP/gsc-client/tree/feature/workflow-alert-event)[workflow-alert-event]. AVINET was mainly focused on metadata.
 
@@ -33,9 +33,9 @@ We discussed about example of code (https://github.com/GeoSmartCity-CIP/gsc-clie
 
 ## GEOBID
 ### Participants
-*Filip
-*Roman
-*Adam
+* Filip
+* Roman
+* Adam
 
 ### Items
 
