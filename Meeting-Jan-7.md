@@ -20,16 +20,22 @@ Out of office.
 We were informed about tracing application on sever side. Stefaan will provide information about avaibility of geoadmin gurus and INTERGRAPH will establish special meeting. 
 ## AVINET
 ### Participants
-
+*Filip
+*Roman
+*Eirick
 ### Items
-
+We discussed about example of code (https://github.com/GeoSmartCity-CIP/gsc-client/tree/feature/workflow-alert-event)[workflow-alert-event]. AVINET was mainly focused on metadata.
 
 ### Action Items
-
+*Add a 'test' catalogue to the source structure
+*To contain one index.html file that provides a framework for navigating and displaying examples
+*An increasing number of example-*.html files to illustrate how to use the use (http://sit.comune.catania.gov.it/mapwork-api/examples/) as a template to get an idea
 
 ## GEOBID
 ### Participants
-
+*Filip
+*Roman
+*Adam
 
 ### Items
 
