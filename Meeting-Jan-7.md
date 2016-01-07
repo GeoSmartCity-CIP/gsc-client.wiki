@@ -11,10 +11,13 @@ Out of office.
 
 ## VMM
 ### Participants
-
+*Filip
+*Roman
+*Kathia
+*Stefaan
 
 ### Items
-
+We were informed about tracing application on sever side. Stefaan will provide information about avaibility of geoadmin gurus and INTERGRAPH will establish special meeting. 
 ## AVINET
 ### Participants
 
