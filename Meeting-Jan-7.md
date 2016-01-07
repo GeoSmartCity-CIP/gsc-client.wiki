@@ -38,12 +38,18 @@ We discussed about example of code (https://github.com/GeoSmartCity-CIP/gsc-clie
 * Roman
 * Adam
 
-### Items
-
 ### Action Items
-
+* GEOBID will contact pilots, which are using their features, to clarify them.
 
 ## MUNICIPIA
 ### Participants
+* Filip
+* Roman
+* Nelson
+* Joao
 
 ### Items
+* We have talked about Crowdsourcing mobile app. For example there was suggested this: (https://www.ushahidi.com/)
+
+### Action Items
+* Next meeting we will join a developer for an alert event administration platform and we will disccus collaboration
