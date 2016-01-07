@@ -9,8 +9,6 @@
 ## SINERGIS
 Out of office.
 
-### Items
-
 ## VMM
 ### Participants
 
