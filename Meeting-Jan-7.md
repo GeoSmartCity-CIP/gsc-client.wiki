@@ -17,7 +17,9 @@ Out of office.
 * Stefaan
 
 ### Items
-We were informed about tracing application on sever side. Stefaan will provide information about avaibility of geoadmin gurus and INTERGRAPH will establish special meeting. 
+* We were informed about tracing application on sever side. 
+* Stefaan will provide information about avaibility of GeoAdmin gurus and INTERGRAPH will establish special meeting.
+ 
 ## AVINET
 ### Participants
 * Filip
@@ -31,6 +33,7 @@ We discussed about example of code (https://github.com/GeoSmartCity-CIP/gsc-clie
 * Add a 'test' catalogue to the source structure
 * To contain one index.html file that provides a framework for navigating and displaying examples
 * An increasing number of example-*.html files to illustrate how to use the use (http://sit.comune.catania.gov.it/mapwork-api/examples/) as a template to get an idea
+* Developers going to build applications based on GeoAdmin should install it and play with it in order to get the feel of applied technologies and structures. They should do it before meeting with GeoAdmin developers (organization of the meeting is in progress). Eiric provided step-by-step instructions how to install GeoAdmin [here](https://github.com/GeoSmartCity-CIP/gsc-geoadmin) and is willing to help in case of troubles.
 
 ## GEOBID
 ### Participants
