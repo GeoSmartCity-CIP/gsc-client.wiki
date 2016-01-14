@@ -16,13 +16,15 @@ Out of office
 ## AVINET
 AVINET did not join the webex meeting.
 
-
-### Items
 ### Action Items
+* Add a 'test' catalogue to the source structure
+* To contain one index.html file that provides a framework for navigating and displaying examples
+* An increasing number of example-*.html files to illustrate how to use the use (http://sit.comune.catania.gov.it/mapwork-api/examples/) as a template to get an idea
+* Developers going to build applications based on GeoAdmin should install it and play with it in order to get the feel of applied technologies and structures. They should do it before meeting with GeoAdmin developers (organization of the meeting is in progress). Eiric provided step-by-step instructions how to install GeoAdmin [here](https://github.com/GeoSmartCity-CIP/gsc-geoadmin) and is willing to help in case of troubles.
 
 
 ## GEOBID
-Out of office
+Out of office.
 
 ## MUNICIPIA
 ### Participants
