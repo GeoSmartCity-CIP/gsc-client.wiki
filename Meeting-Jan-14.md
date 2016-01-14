@@ -36,7 +36,8 @@ Out of office.
 * Roman
 * Filip
 * João
-
-### Items
+* Diogo
 
 ### Action Items
+* We will discuss about our contribution to "administration platform". 
+* the topics are: which libraries, who will do what part, etc. 
