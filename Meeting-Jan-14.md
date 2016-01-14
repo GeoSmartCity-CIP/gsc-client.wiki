@@ -13,7 +13,8 @@
 * Gianni
 
 ### Items
-### Action Items
+Guys form SINERGIS still work on WP4 and they know the deadline of WP5.
+
 ## VMM
 Out of office
  
