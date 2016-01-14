@@ -14,7 +14,7 @@
 Out of office
  
 ## AVINET
-### Participants
+AVINET did not join the webex meeting.
 
 
 ### Items
