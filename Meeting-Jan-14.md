@@ -33,6 +33,9 @@ Out of office.
 
 ## MUNICIPIA
 ### Participants
+* Roman
+* Filip
+* João
 
 ### Items
 
