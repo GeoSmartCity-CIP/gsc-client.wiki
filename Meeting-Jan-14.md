@@ -8,6 +8,10 @@
 
 ## SINERGIS
 ### Participants
+* Filip
+* Roman 
+* Gianni
+
 ### Items
 ### Action Items
 ## VMM
@@ -16,7 +20,7 @@ Out of office
 ## AVINET
 AVINET did not join the webex meeting.
 
-### Action Items
+### Last Action Items
 * Add a 'test' catalogue to the source structure
 * To contain one index.html file that provides a framework for navigating and displaying examples
 * An increasing number of example-*.html files to illustrate how to use the use (http://sit.comune.catania.gov.it/mapwork-api/examples/) as a template to get an idea
