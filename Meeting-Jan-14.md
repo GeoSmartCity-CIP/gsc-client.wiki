@@ -22,9 +22,7 @@ Out of office
 
 
 ## GEOBID
-### Participants
-
-### Action Items
+Out of office
 
 ## MUNICIPIA
 ### Participants
