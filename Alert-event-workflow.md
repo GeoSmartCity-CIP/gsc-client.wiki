@@ -10,3 +10,14 @@
 
 # some issues
 * What statistics should be presented ? 
+
+# mockup
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-21.jpg) *Login and button add event*
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-22.jpg)
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-23.jpg)
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-24.jpg)
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-25.jpg)
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-26.jpg)
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-27.jpg)
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-28.jpg)
+![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-29.jpg)
