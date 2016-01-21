@@ -36,6 +36,7 @@
 
 ### Items
 * WFS issue
+* Roderic suggested it would be good to have meeting together with all of partners to talk about our next deliverable.
 
 
 ## GEOBID
