@@ -35,12 +35,12 @@
 * Roman, Filip, Andrea, Enrico, Roderic
 
 ### Items
-* Sinergis waits until geoadmin will be available
+* Sinergis waits until geoadmin will be available to use
 * Roderic suggested it would be good to have meeting together with all of partners to talk about our next deliverable.
 * WFS issue
 
 ## AVINET
-
+Avinet stuck in the phone conferences.
 
 ## GEOBID
 ### Participants
