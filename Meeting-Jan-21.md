@@ -36,3 +36,8 @@
 
 ### Items
 * WFS issue
+
+
+## GEOBID
+### Participants
+* Filip
