@@ -53,4 +53,4 @@ Avinet stuck in the phone conferences.
 * There is an issue about macrofunction: *Form data entry (box, icons, slider)*. Is it some kind of GUI?
 
 ## VMM and MUNICIPIA
-They were no able to attend today's meeting.
+They were not able to attend today's meeting.
