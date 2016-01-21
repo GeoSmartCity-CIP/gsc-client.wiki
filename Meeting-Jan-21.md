@@ -35,10 +35,19 @@
 * Roman, Filip, Andrea, Enrico, Roderic
 
 ### Items
-* WFS issue
+* Sinergis waits until geoadmin will be available
 * Roderic suggested it would be good to have meeting together with all of partners to talk about our next deliverable.
+* WFS issue
+
+## AVINET
 
 
 ## GEOBID
 ### Participants
 * Filip
+* Adam
+
+### Items
+* Adam sent an email to the partners to clarify the functionality of some macrofunctions and wait to answer.
+* Adam also created a wiki page describing pilot (Ruda-Śląska-Tasks)[Ruda-Śląska-Tasks]
+* There is an issue about macrofunction: *Form data entry (box, icons, slider)*. Is it some kind of GUI?
