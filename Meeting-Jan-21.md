@@ -51,3 +51,6 @@ Avinet stuck in the phone conferences.
 * Adam sent an email to the partners to clarify the functionality of some macrofunctions and wait to answer.
 * Adam also created a wiki page describing pilot (Ruda-Śląska-Tasks)[Ruda-Śląska-Tasks]
 * There is an issue about macrofunction: *Form data entry (box, icons, slider)*. Is it some kind of GUI?
+
+## VMM and MUNICIPIA
+They were no able to attend today's meeting.
