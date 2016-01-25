@@ -1,4 +1,4 @@
-Oeiras Specific Tasks
+# Oeiras Specific Tasks
 **1. Upload data file**
 * The objective is to upload a building footprint in order to use that geometry to calculate the building solar potencial considering other buildings (neighboors)
 * The formats that can be accepted are: shp, gml, kml and CityGML
