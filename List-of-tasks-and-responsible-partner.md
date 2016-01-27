@@ -14,7 +14,7 @@
             <td><a href="view-browse-map">View/browse map</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -22,7 +22,7 @@
             <td><a href="filter-on-attributes">Filter on attributes</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td></td>  
+            <td>To be done</td>  
         </tr>
 
         <tr>
@@ -30,7 +30,7 @@
             <td><a href="info-on-feature">Info on feature</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -38,7 +38,7 @@
             <td><a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -46,7 +46,7 @@
             <td><a href="registration">Self-registration</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -54,7 +54,7 @@
             <td><a href="authentication">Authentication</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -62,7 +62,7 @@
             <td><a href="geocoding">Geocoding/locate</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td></td>
+            <td>To be done</td>
            
         </tr>
 
@@ -71,7 +71,7 @@
             <td><a href="form-data-entry">Form data entry (box, icons, slider)</a></td>
             <td>common</td>
             <td>GEOBID</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -79,7 +79,7 @@
             <td><a href="geo-feature">Comment geo-feature</a></td>
             <td>common</td>
             <td>TRACASA</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
   
         <tr>
@@ -87,7 +87,7 @@
             <td><a href="accessible-map">Accessible map</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
   
         <tr>
@@ -95,7 +95,7 @@
             <td><a href="report">Report</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
   
         <tr>
@@ -103,7 +103,7 @@
             <td><a href="edit-features">Edit features</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
   
         <tr>
@@ -111,7 +111,7 @@
             <td><a href="routing-planner-results">View routing planner results</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
   
         <tr>
@@ -119,7 +119,7 @@
             <td><a href="routing-directions">View routing directions</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -127,7 +127,7 @@
             <td><a href="save-my-route">Save my route</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -135,7 +135,7 @@
             <td><a href="add-save-location">Add/save my location</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -143,7 +143,7 @@
             <td><a href="multilingual">Multilingual</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -151,7 +151,7 @@
             <td><a href="download-data-file">Download data file</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
         <tr>
@@ -159,7 +159,7 @@
             <td><a href="upload-data-file">Upload data file</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
 
 
@@ -168,7 +168,7 @@
             <td><a href="workflow-alert">Workflow alert/event</a></td>
             <td>specific</td>
             <td>INGRCZ</td>
-            <td></td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -176,7 +176,7 @@
             <td><a href="SOS.js">SOS.js and client functionality</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td></td>
+            <td>To be done</td>
         </tr>
     </tbody>
 </table>
