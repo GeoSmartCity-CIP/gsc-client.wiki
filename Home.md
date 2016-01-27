@@ -8,3 +8,7 @@ GSC-client wiki.
 ## Organization info
 * [List of tasks and responsible partners](../wiki/List-of-tasks-and-responsible-partner)
 * [Meeting minutes](Meeting-timetable-and-minutes)
+
+## Pilots pages
+* [Ruda Śląska Tasks](Ruda-Śląska-Tasks)
+* [Oeiras Specific Tasks](Oeiras-Specific-Tasks)
