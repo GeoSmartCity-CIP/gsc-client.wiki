@@ -37,3 +37,11 @@
 * Runar created a nice gsc.js example page to the develop branch, there are an examples, an API reference and a link to library files 
 * Filip will provide information "How to install" and will change the readme.md file 
 
+## GEOBID
+### Participants
+* Filip, Adam
+*
+### Items
+* Macrofunction "Edit geofeatures" (Needed fro Oerias pilots) is only selection of an area. So this can be achieved by OL3/GeoAdmin and therefore we do not need an extra functionality on gsc.js library
+* GEOBID also waits for the response from Maroussi pilot. (There are some issues about required functionality)
+* The answer from Oerias pilot can be found here: [Oeiras Specific Tasks](Oeiras-Specific-Tasks) 
