@@ -15,3 +15,9 @@ GSC-client wiki.
 
 ## Other pages
 * [Alert/event workflow](Alert-event-workflow)
+
+## Deliverables
+An extra meeting, please mark you time preferencies on [doodle](http://doodle.com/poll/78ic7dhgykw5g75a)
+| D5.1 | Intergraph |
+| D5.2 | AVINET |
+| D5.3 | SINERGIS |
