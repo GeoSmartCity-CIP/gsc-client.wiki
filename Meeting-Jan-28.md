@@ -20,3 +20,11 @@
 * no updates to WP5
 * will see more after GeoAdmin meeting on 3 Feb  
 
+## VMM
+### Participants
+* Filip, Katia
+
+### Items
+* VMM and WP5
+* Stefaan provided an url to [GeoAdmin meeting](http://em.starleaf.com/wf/click?upn=HY0zoFACqAaaV8ASBDKOknlNoHue3W77S5iVSPyntUWZ-2FhAb-2BuVWX6-2FX2w0o8awMrEKoq94LlKoRDNGh0QWqsmPz7r7J6qrTeA5DrRddB9iIzzx8wMhTTP4VWOIfjDZodvsAIcxHiLTMJNl1fud7iIalr9b9IIsOCrC6ibpmfuouYSox5u4bgULXGamHGroIHHTECvtAAd9x-2FUNvHHzM0Etq8I0PeeORkCRJpOMoMTFgDWOv5-2Bq53TQL0zRWKMmLlR9B8reln9LyyvGoB7vwRP364GCoc-2BoZjK-2FIHIdjULgGRBxDwpcopU-2FOYdUKasIxTVK3IFw1h0yFcrtlrnRLJQ-3D-3D_-2BXnudtk1sSSBRVBu0CwwvDvqoSyVAol-2BZtEIvSWxSwKahg2zxMqP2OoCqd77JHvvvHBPw-2F3D6T1gN9jI7WZXtwTUNurdde0RlrPw6WYqZL5n1xWSxatKA4ZcbtjEX-2BLJrMZwuTU4a2WLjW-2Fw4Uxsv4pFbwcMOZSMYTj0gqCSWYvy-2BI71Vtxg04sL-2B3dm3S0HgZU4SUbVZvlqcSYBi-2FpESJY584M1w8jOFuFUdZFIOQcLRB1NYyBYYKpqppMM53e-2B)  
+
