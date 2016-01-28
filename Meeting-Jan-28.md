@@ -45,3 +45,6 @@
 * Macrofunction #12 "Edit features" (required from Oeiras pilot) is only a selection of an area. So this can be achieved by OL3/GeoAdmin tools and therefore we do not need an extra functionality on gsc.js library
 * GEOBID also waits for the response from Maroussi pilot. (There are some issues about required functionality)
 * The answer from Oerias pilot can be found here: [Oeiras Specific Tasks](Oeiras-Specific-Tasks) 
+
+### MUNICIAPA
+They did not participate in the meeting.
