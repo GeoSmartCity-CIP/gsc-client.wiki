@@ -34,6 +34,6 @@
 
 ### Items
 * AVINET works on server-side authentication methods and then they will contribute to the client library  
-* Runar created a nice gsc.js page to the develop page
+* Runar created a nice gsc.js example page to the develop branch, there are an examples, an API reference and a link to library files 
 * Filip will provide information "How to install" and will change the readme.md file 
 
