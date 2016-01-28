@@ -13,5 +13,5 @@ GSC-client wiki.
 * [Ruda Śląska Tasks](Ruda-Śląska-Tasks)
 * [Oeiras Specific Tasks](Oeiras-Specific-Tasks)
 
-## Pilots pages
-* Other pages
+## Other pages
+* [Alert/event workflow](Alert-event-workflow)
