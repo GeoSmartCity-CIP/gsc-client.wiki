@@ -14,7 +14,9 @@
  
 ## SINERGIS
 ### Participants
-* 
+* Filip, Gianni, Andrea
 
 ### Items
-*
+* no updates to WP5
+* will see more after GeoAdmin meeting on 3 Feb  
+
