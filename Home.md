@@ -16,6 +16,11 @@ GSC-client wiki.
 ## Other pages
 * [Alert/event workflow](Alert-event-workflow)
 
+## Goals
+* this library should be simple as much as possible
+* this library should be independent as much as possible *(if you need any other library, do not forget to edit dependencies in `package.json` and add the library files to `deps` dir)*
+* each feature should have simple test page *(single `html` document)*
+
 ## Deliverables
 **The meeting is on February 4, 15:00 CET.**
 ~~An extra meeting, please mark you time preferences on [doodle](http://doodle.com/poll/78ic7dhgykw5g75a)~~
