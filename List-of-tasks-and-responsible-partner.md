@@ -103,7 +103,7 @@
             <td><a href="edit-features">Edit features</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>To be done</td>
+            <td><b>In progress</b></td>
         </tr>
   
         <tr>
