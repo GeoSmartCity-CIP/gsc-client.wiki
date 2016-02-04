@@ -27,3 +27,11 @@
 ## Items
 * There is an issue how we can integrate GeoAdmin and gsc.js 
 * Datacataloge should be edited to use with GeoAdmin
+
+## AVINET, SINERGIS
+### Participants
+* Roman, Filip, Andrea, PierGiorgio, Roderic, Giani, Runar
+
+### Items
+* The main conclusion is that we will not use GeoAdmin strictly, most functionality can be provided by OL. If we developed code that fits with OL then there is no problem to use that code with GeoAdmin.
+  
