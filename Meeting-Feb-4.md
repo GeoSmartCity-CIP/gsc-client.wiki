@@ -25,4 +25,4 @@
 * Filip, Roman, Gianni, Andrea
 
 ## Items
-There is an issue how we can integrate GeoAdmin and gsc.js 
+* There is an issue how we can integrate GeoAdmin and gsc.js 
