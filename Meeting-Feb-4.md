@@ -26,3 +26,4 @@
 
 ## Items
 * There is an issue how we can integrate GeoAdmin and gsc.js 
+* Datacataloge should be edited to use with GeoAdmin
