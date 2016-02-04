@@ -19,3 +19,10 @@
 * Server side crowdsourcing API status is beta version
 * We should integrate JSON validation https://github.com/geraintluff/tv4
 * TRACASA is working on SOS.js
+
+## SINERGIS
+### Participants
+* Filip, Roman, Gianni, Andrea
+
+## Items
+There is an issue how we can integrate GeoAdmin and gsc.js 
