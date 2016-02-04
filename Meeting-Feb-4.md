@@ -34,4 +34,5 @@
 
 ### Items
 * The main conclusion is that we will not use GeoAdmin strictly, most functionality can be provided by OL. If we developed code that fits with OL then there is no problem to use that code with GeoAdmin.
+* Runar proposed a new makrofunctionality ```LayerSwitcher control linked to DataCatalogue```. Who is responsible for this is still not assigned. 
   
