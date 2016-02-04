@@ -178,6 +178,13 @@
             <td>TRACASA</td>
             <td>To be done</td>
         </tr>
+        <tr>
+            <td>22</td>
+            <td>LayerSwitcher control linked to DataCatalogue</td>
+            <td>New task, for consideration</td>
+            <td>Not assigned</td>
+            <td>To be done</td>
+        </tr>
     </tbody>
 </table>
 
