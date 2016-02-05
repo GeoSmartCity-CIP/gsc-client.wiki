@@ -22,8 +22,6 @@ GSC-client wiki.
 * each feature should have simple test page *(single `html` document)*
 
 ## Deliverables
-**The [meeting](https://intergraph.webex.com/intergraph/j.php?MTID=m33e9669294422aa48c0f680d4fc318c3) is on February 4, 15:00 CET.**
-~~An extra meeting, please mark you time preferences on [doodle](http://doodle.com/poll/78ic7dhgykw5g75a)~~
 
 | D5.* | partner |
 |------|----------|
