@@ -13,5 +13,5 @@ Communication interface of the server is given by [crowd-sourcing.json](https://
 ## Testing
 
 ## Future Work
-*The module is currently used in crowd-sourcing administration web application. The application is under development. It is expected that feedback obtained during the implementation will lead to improvements of the client module.
+* The module is currently used in crowd-sourcing administration web application. The application is under development. It is expected that feedback obtained during the implementation will lead to improvements of the client module.
 * Validation will be added. As the communication interface is defined by JSONSchema, validation of outcomming messages can be easily added to the client module.
