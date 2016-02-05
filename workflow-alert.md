@@ -1,4 +1,4 @@
-# Crowd-Sourcing Client Library Module
+# Crowd-Sourcing Client Library
 The crowd-sourcing module is part of enclosing csc-client library and provides communication with [crowd-sourcing server](https://github.com/GeoSmartCity-CIP/crowd-sourcing). The basic functionality provides submition of an event, event listing, retrieving of server configuration etc.
 
 ## Technologies
