@@ -180,7 +180,7 @@
         </tr>
         <tr>
             <td>22</td>
-            <td>LayerSwitcher control linked to DataCatalogue</td>
+            <td><a href="LayerSwitcherControl">LayerSwitcher control linked to DataCatalogue</a></td>
             <td>Common (New task for consideration)</td>
             <td>Not assigned</td>
             <td>To be done</td>
