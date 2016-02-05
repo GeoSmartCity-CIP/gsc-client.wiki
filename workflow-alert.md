@@ -8,9 +8,10 @@ In order to be compatible with the rest of the gsc-client library, JavaScript is
 The module is at the moment in an alpha state, i.e. after initial testing.
 
 ## Interface
-Communication interface of the server is given by [crowd-sourcing.json](https://github.com/GeoSmartCity-CIP/crowd-sourcing/blob/master/server/CrowdSourcing/json-schema/crowd-sourcing.json).
+Communication interface of the server is given by [crowd-sourcing.json](https://github.com/GeoSmartCity-CIP/crowd-sourcing/blob/master/server/CrowdSourcing/json-schema/crowd-sourcing.json). It's a JSONSchema document.
 
 ## Testing
 
 ## Future Work
-The module is currently used in crowd-sourcing administration web application. The application is under development. It is expected that feedback obtained during the implementation will lead to improvements of the client module.
+*The module is currently used in crowd-sourcing administration web application. The application is under development. It is expected that feedback obtained during the implementation will lead to improvements of the client module.
+* Validation will be added. As the communication interface is defined by JSONSchema, validation of outcomming messages can be easily added to the client module.
