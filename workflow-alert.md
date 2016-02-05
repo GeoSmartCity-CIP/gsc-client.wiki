@@ -11,8 +11,14 @@ The module is at the moment in an alpha state, i.e. after initial testing.
 Communication interface of the server is given by [crowd-sourcing.json](https://github.com/GeoSmartCity-CIP/crowd-sourcing/blob/master/server/CrowdSourcing/json-schema/crowd-sourcing.json). It's a JSONSchema document.
 
 ## Dependencies
+This library depends on several javascript libraries. There is a list bellow.
+* [jQuery](https://jquery.com/)
+* [OpenLayers](http://openlayers.org/)
 
 ## Testing
+
+
+## Examples
 
 ## Future Work
 * The module is currently used in crowd-sourcing administration web application. The application is under development. It is expected that feedback obtained during the implementation will lead to improvements of the client module.
