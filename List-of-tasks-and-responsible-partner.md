@@ -176,7 +176,7 @@
             <td><a href="SOS.js">SOS.js and client functionality</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td>To be done</td>
+            <td>On development. Pending upload to GSC</td>
         </tr>
         <tr>
             <td>22</td>
