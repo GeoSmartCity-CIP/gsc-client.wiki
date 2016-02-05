@@ -14,7 +14,7 @@ GSC-client wiki.
 * [Oeiras Specific Tasks](Oeiras-Specific-Tasks)
 
 ## Other pages
-* [Alert/event workflow](Alert-event-workflow)
+* [Crowdsourcing-Administration-Platform](https://github.com/GeoSmartCity-CIP/gsc-client/wiki/Crowdsourcing-Administration-Platform)
 
 ## Goals
 * this library should be simple as much as possible
