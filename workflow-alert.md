@@ -10,6 +10,8 @@ The module is at the moment in an alpha state, i.e. after initial testing.
 ## Interface
 Communication interface of the server is given by [crowd-sourcing.json](https://github.com/GeoSmartCity-CIP/crowd-sourcing/blob/master/server/CrowdSourcing/json-schema/crowd-sourcing.json). It's a JSONSchema document.
 
+## Dependencies
+
 ## Testing
 
 ## Future Work
