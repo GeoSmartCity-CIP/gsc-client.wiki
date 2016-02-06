@@ -14,14 +14,25 @@
 # mockup
 *<div style="text-align:center" align="center">Fig. 1: Login and button add event</div>*
 ![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-21.jpg)
+####crowd-sourcing functionality:
+* getEvents
+* possibility: display them on the map
+
 *<div style="text-align:center" align="center">Fig. 2: Add event, step 1 - welcoming.</div>*
 ![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-22.jpg)
+
 *<div style="text-align:center" align="center">Fig. 3: Add event, step 2 - set location.</div>*
 ![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-23.jpg)
+
 *<div style="text-align:center" align="center">Fig. 4: Add event, step 3 - type, description, attachment.</div>*
 ![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-24.jpg)
+
 *<div style="text-align:center" align="center">Fig. 5: Add event, step 4 - user identification.</div>*
 ![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-25.jpg)
+
+####crowd-sourcing functionality:
+* addEvent
+
 *<div style="text-align:center" align="center">Fig. 6: Click on an event - table of the attributes.</div>*
 ![](http://geo.mapshakers.com:222/websites/gsc/03%20Oeiras%20mockups-26.jpg)
 *<div style="text-align:center" align="center">Fig. 7: Login.</div>*
