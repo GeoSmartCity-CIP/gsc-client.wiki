@@ -20,7 +20,7 @@ SINERGIS did not participate the meeting
 ## Items
 Possibility of usage of another external libraries. Which LICENSES may we use? INTERGRAPH will find it.
 For upload/read shapefile (at least 3 files) the user should zip the files and than upload them.
-OERIAS did not respond to any Adams questions.
+Maroussi did not respond to any Adams questions. But they will this week.
 GEOBID will writes the relevant  macrofunction pages.
 
 ## AVINET
