@@ -188,7 +188,7 @@
     </tbody>
 </table>
 
-# How are macrofunctions used in the pilots
+# Macrofunctions and the pilots
 
 | macrofunction                | Reggio | Turku | Maroussi | Girona | Flanders | Oerias | Ruda Śl | SUM |
 |------------------------------|--------|-------|----------|--------|----------|--------|---------|-----|
