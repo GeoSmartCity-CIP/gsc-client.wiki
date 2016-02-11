@@ -190,7 +190,7 @@
 
 # Macrofunctions and the pilots
 
-| macrofunction                | Reggio | Turku | Maroussi | Girona | Flanders | Oerias | Ruda Śl | SUM |
+| macrofunction                | Reggio | Turku | Mar. | Gir. | Fland. | Oerias | Ruda Śl | SUM |
 |------------------------------|--------|-------|----------|--------|----------|--------|---------|-----|
 | View/browse map              | 1      | 1     | 1        | 1      | 1        | 1      | 1       | 7   |
 | Accessible map               |        |       | 1        |        |          |        |         | 1   |
