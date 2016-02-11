@@ -22,6 +22,7 @@ GSC-client wiki.
 * each feature should have simple test page *(single `html` document)*
 
 ## Deliverables
+**<span style="color: green"> As for D5.1 and D5.2 there’re still functionalities with no or very limited description. Please, go to [List-of-tasks-and-responsible-partner](../List-of-tasks-and-responsible-partner), click on a task you’re responsible for and fill in appropriate description. You can find an inspiration at [workflow-alert](../workflow-alert).</span>**
 
 | D5.* | partner |
 |------|----------|
