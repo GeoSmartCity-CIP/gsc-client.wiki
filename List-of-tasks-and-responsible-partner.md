@@ -14,7 +14,7 @@
             <td><a href="view-browse-map">View/browse map</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -22,7 +22,7 @@
             <td><a href="filter-on-attributes">Filter on attributes</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>To be done</td>  
+            <td>In progress</td>  
         </tr>
 
         <tr>
@@ -30,7 +30,7 @@
             <td><a href="info-on-feature">Info on feature</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -38,7 +38,7 @@
             <td><a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
