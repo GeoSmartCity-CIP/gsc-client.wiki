@@ -12,6 +12,7 @@ GSC-client wiki.
 ## Pilots pages
 * [Ruda Śląska Tasks](Ruda-Śląska-Tasks)
 * [Oeiras Specific Tasks](Oeiras-Specific-Tasks)
+* [Maroussi Specific Tasks](Maroussi-Specific-Tasks)
 
 ## Other pages
 * [Crowdsourcing-Administration-Platform](https://github.com/GeoSmartCity-CIP/gsc-client/wiki/Crowdsourcing-Administration-Platform)
