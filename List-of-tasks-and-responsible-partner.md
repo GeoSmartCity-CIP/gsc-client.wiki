@@ -159,7 +159,7 @@
             <td><a href="upload-data-file">Upload data file</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
 
