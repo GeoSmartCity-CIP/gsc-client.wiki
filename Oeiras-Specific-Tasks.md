@@ -1,6 +1,6 @@
 # Oeiras Specific Tasks
 **1. Upload data file**
-* The objective is to upload a building footprint in order to use that geometry to calculate the building solar potencial considering other buildings (neighboors)
+* The objective is to upload a building footprint in order to use that geometry to calculate the building solar potential considering other buildings (neighboors)
 * The formats that can be accepted are: shp, gml, kml and CityGML
 * For the shp and gml formats the building height above ground must be an attribute or an input
 
