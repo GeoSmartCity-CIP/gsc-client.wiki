@@ -19,5 +19,5 @@ This library depends on several leading javascript libraries. There is a list be
 **TO DO!** [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
 
 ## Future Work
-# Research best way to manage editing
+* Research best way to manage editing
 * Developing objects for the map display function, test cases and examples
