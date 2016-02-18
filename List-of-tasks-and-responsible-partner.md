@@ -176,7 +176,7 @@
             <td><a href="SOS.js">SOS.js and client functionality</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td>In progress</td>
+            <td><b>In progress</b></td>
         </tr>
         <tr>
             <td>22</td>
