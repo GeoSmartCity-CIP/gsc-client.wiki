@@ -14,3 +14,11 @@ Roman, Filip, Javier, Juan Luis
 ## Items
 Javier introduced a new colleague Juan Luis - welcome on board - which will contribute to the gsc-client.
 TRACASA will fill the feature description:  https://github.com/GeoSmartCity-CIP/gsc-client/wiki/geo-feature , https://github.com/GeoSmartCity-CIP/gsc-client/wiki/report , https://github.com/GeoSmartCity-CIP/gsc-client/wiki/SOS.js
+
+
+### SINERGIS
+## Participants
+Roman, Filip, Gianni
+
+## Items
+Gianni will run grunt to build gsc-client library.
