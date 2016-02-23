@@ -21,8 +21,6 @@ jQuery
 OpenLayers
 
 
-TO DO! In addition to unit testing there is an integration test available at the test page
-
 ##Examples
 
 TO DO
