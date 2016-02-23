@@ -76,7 +76,7 @@
 
         <tr>
             <td>9</td>
-            <td><a href="geo-feature">Comment geo-feature</a></td>
+            <td><a href="comment-geo-feature">Comment geo-feature</a></td>
             <td>common</td>
             <td>TRACASA</td>
             <td>To be done</td>
