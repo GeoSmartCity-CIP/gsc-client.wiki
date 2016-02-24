@@ -1,5 +1,5 @@
 # View routing directions module
-This module is part of enclosing gsc-client library and provides capabilities for viewing directions on the map.
+This module is part of enclosing gsc-client library and provides directions for moving from one location to another.
 ## Technologies
 In order to be compatible with the rest of the gsc-client library, JavaScript is used as the base technology.
 ## Current Status
