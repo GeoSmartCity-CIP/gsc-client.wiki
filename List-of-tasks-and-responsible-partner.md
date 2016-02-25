@@ -46,7 +46,7 @@
             <td><a href="registration">Self-registration</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -54,7 +54,7 @@
             <td><a href="authentication">Authentication</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -62,7 +62,7 @@
             <td><a href="geocoding">Geocoding/locate</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>To be done</td>
+            <td>In progress</td>
            
         </tr>
 
@@ -71,7 +71,7 @@
             <td><a href="form-data-entry">Form data entry (box, icons, slider)</a></td>
             <td>common</td>
             <td>GEOBID</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -79,7 +79,7 @@
             <td><a href="comment-geo-feature">Comment geo-feature</a></td>
             <td>common</td>
             <td>TRACASA</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
   
         <tr>
@@ -87,7 +87,7 @@
             <td><a href="accessible-map">Accessible map</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
   
         <tr>
@@ -95,7 +95,7 @@
             <td><a href="report">Report</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
   
         <tr>
@@ -103,7 +103,7 @@
             <td><a href="edit-features">Edit features</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td><b>In progress</b></td>
+            <td>In progress</td>
         </tr>
   
         <tr>
@@ -111,7 +111,7 @@
             <td><a href="routing-planner-results">View routing planner results</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
   
         <tr>
@@ -119,7 +119,7 @@
             <td><a href="routing-directions">View routing directions</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -127,7 +127,7 @@
             <td><a href="save-my-route">Save my route</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -135,7 +135,7 @@
             <td><a href="add-save-location">Add/save my location</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -143,7 +143,7 @@
             <td><a href="multilingual">Multilingual</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -151,7 +151,7 @@
             <td><a href="download-data-file">Download data file</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -168,7 +168,7 @@
             <td><a href="workflow-alert">Workflow alert/event</a></td>
             <td>specific</td>
             <td>INGRCZ</td>
-            <td><b>In progress</b></td>
+            <td>In progress</td>
         </tr>
 
         <tr>
@@ -183,7 +183,7 @@
             <td><a href="LayerSwitcherControl">LayerSwitcher control linked to DataCatalogue</a></td>
             <td>Common (New task for consideration)</td>
             <td>Not assigned</td>
-            <td>To be done</td>
+            <td>In progress</td>
         </tr>
     </tbody>
 </table>
