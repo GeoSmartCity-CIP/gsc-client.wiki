@@ -168,7 +168,7 @@
             <td><a href="workflow-alert">Workflow alert/event</a></td>
             <td>specific</td>
             <td>INGRCZ</td>
-            <td>In progress</td>
+            <td>Solved, testing</td>
         </tr>
 
         <tr>
