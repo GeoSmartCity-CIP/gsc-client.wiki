@@ -1,5 +1,5 @@
 ###Comment Geo Feature
-The "Comment Geo Feature" module is part of enclosing csc-client library and provides communication with crowd-sourcing server. The basic functionality provides the choice of clicking over a feature and upload a comment about it.
+The "Comment Geo Feature" module will be part of gsc-client. Its basic functionality provides the choice of clicking over a feature and upload a comment about it.
 
 ##Technologies
 
@@ -11,7 +11,7 @@ The module is at the moment in requirements clarification phase.
 
 ##Interface
 
-Communication interface of the server is given by crowd-sourcing.json. It's a JSONSchema document.
+A menu option in the Web viewer.
 
 ##Dependencies
 
