@@ -1,5 +1,5 @@
 ###Report
-The "Report" module is part of enclosing csc-client library and provides communication with crowd-sourcing server. The basic functionality provides the choice of printing a report with a image map taken from the screen.
+The "Report" module be part of gsc-client. Its basic functionality provides the choice of printing a report with a image map taken from the screen.
 
 ##Technologies
 
@@ -11,7 +11,7 @@ The module is at the moment in requirements clarification phase.
 
 ##Interface
 
-Communication interface of the server is given by crowd-sourcing.json. It's a JSONSchema document.
+A menu option on the Web viewer will create the report
 
 ##Dependencies
 
