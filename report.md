@@ -1,5 +1,5 @@
 ###Report
-The "Report" module be part of gsc-client. Its basic functionality provides the choice of printing a report with a image map taken from the screen.
+The "Report" module be part of gsc-client. Its basic functionality provides the choice of printing a report with an image map taken from the screen.
 
 ##Technologies
 
