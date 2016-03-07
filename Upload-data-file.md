@@ -11,7 +11,7 @@ This module is under development.
 This library depends on several leading javascript libraries. There is a list below.
 * [jQuery](https://jquery.com/)
 * [OpenLayers](http://openlayers.org/)
-* [zip.js](http://gildas-lormeau.github.io/zip.js/) _If uploading .zip will be required_
+* [jszip](https://www.npmjs.com/package/jszip) _If uploading .zip will be required_
 
 ## Testing
 **TO DO!** Create unit test and a test page
