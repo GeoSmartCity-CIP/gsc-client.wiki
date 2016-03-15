@@ -7,7 +7,7 @@ In order to be compatible with the rest of the gsc-client library, JavaScript is
 
 ##Current Status
 
-The module is at the moment in requirements clarification phase.
+The module is at the moment in developement phase.
 
 ##Interface
 
@@ -23,8 +23,8 @@ OpenLayers
 
 ##Examples
 
-TO DO
+On going
 
 ##Future Work
 
-TO DO
+Testing and deployment
