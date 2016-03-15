@@ -30,4 +30,4 @@ On going
 ## Future Work
 
 The library is currently used in a web application, this application is under development.
-We need to create example and test links.
+We need to create examples and make them available.
