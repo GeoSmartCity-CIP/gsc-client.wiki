@@ -1,4 +1,4 @@
-# Filter on attribute module
+# Info on feature
 The module is part of enclosing gsc-client library and provides the components to get info on a specific feature. 
 The user clicks on a feature in the map, the application will open a popup with the detailed information on this feature.
 
