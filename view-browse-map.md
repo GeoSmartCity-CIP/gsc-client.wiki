@@ -9,14 +9,16 @@ This module is not yet developed.
 
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
-* [jQuery](https://jquery.com/)
 * [OpenLayers](http://openlayers.org/)
 
 ## Testing
 **TO DO!** Create unit test and a test page
 
 ## Examples
-**TO DO!** [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
+Show a map with pan and zoom functions
+
+* [Openlayers example page](http://openlayers.org/en/v3.14.2/examples/localized-openstreetmap.html?q=osm)
+* [GSC client example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
 
 ## Future Work
 * Developing objects for the map display function, test cases and examples
