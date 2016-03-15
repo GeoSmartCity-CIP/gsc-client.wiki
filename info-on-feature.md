@@ -10,14 +10,14 @@ This module is not yet developed.
 
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
-* [jQuery](https://jquery.com/)
 * [OpenLayers](http://openlayers.org/)
 
 ## Testing
 **TO DO!** Create unit test and a test page
 
 ## Examples
-**TO DO!** [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
+This example show a map with info functionality.
+[GSC client example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
 
 ## Future Work
-* Developing objects for the map display function, test cases and examples
+* Developing object that on click on map, launch a wfs select feature request, response will be used to create a popup that show the detail of feature. Developing also test cases and examples
