@@ -16,10 +16,10 @@ This library depends on several leading javascript libraries. There is a list be
 * [OpenLayers](http://openlayers.org/)
 
 ## Testing
-**TO DO!** In addition to unit testing there is an integration test available at [the test page](http://geo.mapshakers.com:222/websites/GSC/test/cs/)
+Unit testing
 
 ## Examples
-**TO DO!** There are some examples available at [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
+There are some examples available at [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html). To be done.
 
 ## Future Work
 * The module is currently used in crowd-sourcing administration web application. The application is under development. It is expected that feedback obtained during the implementation will lead to improvements of the client module.
