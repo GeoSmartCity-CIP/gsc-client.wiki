@@ -23,7 +23,7 @@ OpenLayers
 
 ##Examples
 
-On going
+https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html
 
 ##Future Work
 
