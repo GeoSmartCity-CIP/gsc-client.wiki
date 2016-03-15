@@ -21,7 +21,7 @@ The code is agnostic JavaScript, with no dependencies on other libraries.
 
 ## Testing
 
-Test are being implemented.
+Test are available here https://github.com/GeoSmartCity-CIP/gsc-sos.js/tree/master/tests
 
 ## Examples
 
