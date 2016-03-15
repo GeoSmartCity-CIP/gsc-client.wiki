@@ -25,7 +25,7 @@ OpenLayers
 
 [Code](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html)
 
-[view](http://htmlpreview.github.io/?https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html)
+[View](http://htmlpreview.github.io/?https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html)
 
 ##Future Work
 
