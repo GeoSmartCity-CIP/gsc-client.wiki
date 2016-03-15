@@ -13,7 +13,7 @@ The module is currently under development and testing.
 * [Bootstrap](http://bootstrap.com) for dialogue CSS classes
 
 ## Testing
-tbd
+The testing is implemented as unit tests using Qunit to verify the technical performance, operation of the service.
 
 ## Examples
 ````
