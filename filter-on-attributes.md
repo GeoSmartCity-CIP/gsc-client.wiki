@@ -16,7 +16,8 @@ This library depends on several leading javascript libraries. There is a list be
 **TO DO!** Create unit test and a test page
 
 ## Examples
-**TO DO!** [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
+Filter features of a layer on a selected parameter. Will use wfs filters elements.
+[GSC client example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
 
 ## Future Work
-* Developing objects for the map display function, test cases and examples
+* Developing object for the filter functionality on features, test cases and examples
