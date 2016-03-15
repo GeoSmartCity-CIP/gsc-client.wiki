@@ -16,7 +16,7 @@ This library depends on several leading javascript libraries. There is a list be
 * [OpenLayers](http://openlayers.org/)
 
 ## Testing
-Unit testing
+TO DO! Create unit test and a test page
 
 ## Examples
 There are some examples available at [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html). To be done.
