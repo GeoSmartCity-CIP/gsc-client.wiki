@@ -10,7 +10,6 @@ This module is not yet developed.
 
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
-* [jQuery](https://jquery.com/)
 * [OpenLayers](http://openlayers.org/)
 * [D3js](https://d3js.org/)
 
@@ -18,7 +17,10 @@ This library depends on several leading javascript libraries. There is a list be
 **TO DO!** Create unit test and a test page
 
 ## Examples
-**TO DO!** [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
+This pages shows examples of dashboard. 
+* Population Pyramid [D3js example page](http://bl.ocks.org/mbostock/4062085)
+* Pie chart [D3js example page](https://live.zoomdata.com/zoomdata/visualization?__target=embedded&key=52265abb6abdbcaa8c217789#51db7ad4e4b04caf9ab346db-51db7ad4e4b04caf9ab346d5)
+* [GSC client example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
 
 ## Future Work
-* Developing objects for the map display function, test cases and examples
+* Developing objects for dashboard function, test cases and examples
