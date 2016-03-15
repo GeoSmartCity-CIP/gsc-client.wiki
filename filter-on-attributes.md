@@ -9,7 +9,6 @@ This module is not yet developed.
 
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
-* [jQuery](https://jquery.com/)
 * [OpenLayers](http://openlayers.org/)
 
 ## Testing
