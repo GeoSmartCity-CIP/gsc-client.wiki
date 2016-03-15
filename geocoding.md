@@ -6,14 +6,14 @@ This module implements library functions to geocode geographical names into coor
 Developed in JavaScript on the client-side - depending on running instance of GSC Hub
 
 ## Current Status
-Module under development
+The module is currently under development and testing.
 
 ## Dependencies
-* [jQuery](https://jquery.com/) for AJAX requests
+* [jQuery](https://jquery.com/) for AJAX requests, deferred promises
 * [Bootstrap](http://bootstrap.com) for dialogue CSS classes
 
 ## Testing
-The 
+The testing is being implemented as unit tests using Qunit.
 
 ## Examples
 ````
