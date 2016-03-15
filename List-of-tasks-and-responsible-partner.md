@@ -176,7 +176,7 @@
             <td><a href="gsc-sos.js">gsc-sos.js and client functionality</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td><b>Done</b></td>
+            <td><b>Solved, Testing</b></td>
         </tr>
         <tr>
             <td>22</td>
