@@ -25,7 +25,7 @@ Test are available here https://github.com/GeoSmartCity-CIP/gsc-sos.js/tree/mast
 
 ## Examples
 
-To do.
+On going
 
 ## Future Work
 
