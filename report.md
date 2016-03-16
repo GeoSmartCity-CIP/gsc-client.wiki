@@ -20,6 +20,7 @@ This library depends on several leading javascript libraries. There is a list be
 jQuery
 OpenLayers
 
+Client generated PDF using [jsPDF](https://parall.ax/products/jspdf) or pdfmake[pdfmake](http://pdfmake.org/).
 
 ##Examples
 
