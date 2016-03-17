@@ -6,3 +6,34 @@
 | AVINET        | 12:00         |[webex](https://intergraph.webex.com/intergraph/j.php?MTID=m7fc68e8a4b267c564d0c8cff4c7b26ea), pass: 8EJSkK43  |
 | GEOBID        | 13:00         |[webex](https://intergraph.webex.com/intergraph/j.php?MTID=m7fc68e8a4b267c564d0c8cff4c7b26ea), pass: 8EJSkK43 |
 | TUAS        | 13:30         |[webex](https://intergraph.webex.com/intergraph/j.php?MTID=m7fc68e8a4b267c564d0c8cff4c7b26ea), pass: 8EJSkK43 |
+
+## TRACASA
+### Participats
+* Filip, Roman, Juan Luis
+
+TRACASA have been working on gsc-client features with this results: 
+
+### Report 
+https://github.com/GeoSmartCity-CIP/gsc-client/wiki/report
+Its basic functionality provides the choice of printing a report with an image map taken from the screen.
+**Proposed functionality:**
+*   Provide a print method for the map viewer in PDF format downloaded by the browser.
+*   Client generated PDF using jsPDF o pdfmake.
+*   Compatibility with IE9+, Firefox 3+, Chrome, Safari 3+, Opera. Recommended E10 or later.
+*   Options:  A4, A3. Landscape and portrait. Scale, title, logo, data,..
+*   Optional: Legend. 
+*   Optional: Alphanumeric information as result of a previous request operation.  
+
+ 
+###Comment geo-feature 
+https://github.com/GeoSmartCity-CIP/gsc-client/wiki/comment-geo-feature
+Its basic functionality provides the choice of clicking over a feature and upload a comment about it.
+**Proposed functionality:**
+
+1.       Activate the tool
+2.       Click on a map point
+3.       Appear a list of features on that point. (it is possible to have more than one different feature)
+4.       User chooses one.  A new dialog box appear to introduce the comment. 
+5.       User logged fills it.
+6.       User sends it  (WFS,  JSON, …). 
+7.       Operation feedback (message, email….)
