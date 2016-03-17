@@ -37,3 +37,27 @@ Its basic functionality provides the choice of clicking over a feature and uploa
 5.       User logged fills it.
 6.       User sends it  (WFS,  JSON, …). 
 7.       Operation feedback (message, email….)
+
+
+## SINERGIS
+### Features
+<a href="view-browse-map">View/browse map</a>
+<a href="filter-on-attributes">Filter on attributes</a>
+<a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a>
+
+## EPSILON
+### Features 
+<a href="routing-planner-results">View routing planner results</a>
+<a href="routing-directions">View routing directions</a> 
+
+
+## AVINET
+### Features
+<a href="save-my-route">Save my route</a>
+<a href="add-save-location">Add/save my location</a>
+<a href="multilingual">Multilingual</a>
+
+## GEOBID
+### Features
+<a href="upload-data-file">Upload data file</a>
+<a href="edit-features">Edit features</a>
