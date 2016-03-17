@@ -42,22 +42,42 @@ Its basic functionality provides the choice of clicking over a feature and uploa
 ## SINERGIS
 ### Features
 <a href="view-browse-map">View/browse map</a>
+
 <a href="filter-on-attributes">Filter on attributes</a>
+
+<a href="info-on-feature">Info on feature</a>
+
 <a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a>
 
 ## EPSILON
 ### Features 
 <a href="routing-planner-results">View routing planner results</a>
+
 <a href="routing-directions">View routing directions</a> 
 
 
 ## AVINET
 ### Features
+<a href="registration">Self-registration</a>
+
+<a href="authentication">Authentication</a>
+
+<a href="geocoding">Geocoding/locate</a>
+
 <a href="save-my-route">Save my route</a>
+
 <a href="add-save-location">Add/save my location</a>
+
 <a href="multilingual">Multilingual</a>
+
+<a href="accessible-map">Accessible map</a>
 
 ## GEOBID
 ### Features
+<a href="form-data-entry">Form data entry (box, icons, slider)</a>
+
 <a href="upload-data-file">Upload data file</a>
+
+<a href="upload-data-file">Upload data file</a>
+
 <a href="edit-features">Edit features</a>
