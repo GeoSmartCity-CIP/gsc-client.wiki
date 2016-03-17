@@ -62,19 +62,21 @@ Runar opened these issues:
 * Graphical UI via DOM and css: https://github.com/GeoSmartCity-CIP/gsc-client/issues/17
 
 ### Features
-Self-registration
+<a href="registration">Self-registration</a>
 
-Authentication
+<a href="authentication">Authentication</a>
 
-Geocoding/locate
+<a href="geocoding">Geocoding/locate</a>
 
-Save my route
+<a href="form-data-entry">Form data entry (box, icons, slider)</a>
 
-Add/save my location
+<a href="accessible-map">Accessible map</a>
 
-Multilingual
+<a href="save-my-route">Save my route</a>
 
-Accessible map
+<a href="add-save-location">Add/save my location</a>
+
+<a href="multilingual">Multilingual</a>
 
 ## GEOBID
 ### Features
