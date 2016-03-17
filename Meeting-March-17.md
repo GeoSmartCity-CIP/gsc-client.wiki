@@ -53,20 +53,13 @@ Its basic functionality provides the choice of clicking over a feature and uploa
 
 
 ## AVINET
-### Features
-#####<a href="registration">Self-registration</a>
+### Participants 
+Filip, Roman, Runar
 
-#####<a href="authentication">Authentication</a>
-
-#####<a href="geocoding">Geocoding/locate</a>
-
-#####<a href="save-my-route">Save my route</a>
-
-#####<a href="add-save-location">Add/save my location</a>
-
-#####<a href="multilingual">Multilingual</a>
-
-#####<a href="accessible-map">Accessible map</a>
+### Items
+Runar opened these issues:
+* gsc.config: https://github.com/GeoSmartCity-CIP/gsc-client/issues/16client/issues/17
+* Graphical UI via DOM and css: https://github.com/GeoSmartCity-CIP/gsc-client/issues/17
 
 ## GEOBID
 ### Features
