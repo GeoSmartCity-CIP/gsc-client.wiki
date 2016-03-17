@@ -61,6 +61,21 @@ Runar opened these issues:
 * gsc.config: https://github.com/GeoSmartCity-CIP/gsc-client/issues/16client/issues/17
 * Graphical UI via DOM and css: https://github.com/GeoSmartCity-CIP/gsc-client/issues/17
 
+### Features
+Self-registration
+
+Authentication
+
+Geocoding/locate
+
+Save my route
+
+Add/save my location
+
+Multilingual
+
+Accessible map
+
 ## GEOBID
 ### Features
 #####<a href="form-data-entry">Form data entry (box, icons, slider)</a>
