@@ -11,10 +11,7 @@
 ### Participats
 * Filip, Roman, Juan Luis
 
-TRACASA have been working on gsc-client features with this results: 
-
-### Report 
-https://github.com/GeoSmartCity-CIP/gsc-client/wiki/report
+##### [Report](https://github.com/GeoSmartCity-CIP/gsc-client/wiki/report)
 Its basic functionality provides the choice of printing a report with an image map taken from the screen.
 **Proposed functionality:**
 *   Provide a print method for the map viewer in PDF format downloaded by the browser.
@@ -25,8 +22,7 @@ Its basic functionality provides the choice of printing a report with an image m
 *   Optional: Alphanumeric information as result of a previous request operation.  
 
  
-###Comment geo-feature 
-https://github.com/GeoSmartCity-CIP/gsc-client/wiki/comment-geo-feature
+##### [Comment geo-feature](https://github.com/GeoSmartCity-CIP/gsc-client/wiki/comment-geo-feature) 
 Its basic functionality provides the choice of clicking over a feature and upload a comment about it.
 **Proposed functionality:**
 
@@ -41,43 +37,43 @@ Its basic functionality provides the choice of clicking over a feature and uploa
 
 ## SINERGIS
 ### Features
-<a href="view-browse-map">View/browse map</a>
+#####<a href="view-browse-map">View/browse map</a>
 
-<a href="filter-on-attributes">Filter on attributes</a>
+#####<a href="filter-on-attributes">Filter on attributes</a>
 
-<a href="info-on-feature">Info on feature</a>
+#####<a href="info-on-feature">Info on feature</a>
 
-<a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a>
+#####<a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a>
 
 ## EPSILON
 ### Features 
-<a href="routing-planner-results">View routing planner results</a>
+#####<a href="routing-planner-results">View routing planner results</a>
 
-<a href="routing-directions">View routing directions</a> 
+#####<a href="routing-directions">View routing directions</a> 
 
 
 ## AVINET
 ### Features
-<a href="registration">Self-registration</a>
+#####<a href="registration">Self-registration</a>
 
-<a href="authentication">Authentication</a>
+#####<a href="authentication">Authentication</a>
 
-<a href="geocoding">Geocoding/locate</a>
+#####<a href="geocoding">Geocoding/locate</a>
 
-<a href="save-my-route">Save my route</a>
+#####<a href="save-my-route">Save my route</a>
 
-<a href="add-save-location">Add/save my location</a>
+#####<a href="add-save-location">Add/save my location</a>
 
-<a href="multilingual">Multilingual</a>
+#####<a href="multilingual">Multilingual</a>
 
-<a href="accessible-map">Accessible map</a>
+#####<a href="accessible-map">Accessible map</a>
 
 ## GEOBID
 ### Features
-<a href="form-data-entry">Form data entry (box, icons, slider)</a>
+#####<a href="form-data-entry">Form data entry (box, icons, slider)</a>
 
-<a href="upload-data-file">Upload data file</a>
+#####<a href="upload-data-file">Upload data file</a>
 
-<a href="upload-data-file">Upload data file</a>
+#####<a href="upload-data-file">Upload data file</a>
 
-<a href="edit-features">Edit features</a>
+#####<a href="edit-features">Edit features</a>
