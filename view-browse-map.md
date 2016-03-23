@@ -18,7 +18,7 @@ This library depends on several leading javascript libraries. There is a list be
 Show a map with pan and zoom functions
 
 * [Openlayers example page](http://openlayers.org/en/v3.14.2/examples/localized-openstreetmap.html?q=osm)
-* [GSC client example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
+* [GSC client example page](http://hub.geosmartcity.eu/gsc-client/examples/viewbrowsermap.html)
 
 ## Future Work
 * Developing objects for the map display function, test cases and examples
