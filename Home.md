@@ -4,6 +4,7 @@ GSC-client wiki.
 * [Git Workflow](../wiki/git-workflow)
 * [Contributing to GSC-client](../wiki/Contributing)
 * [Setting up the development environment](../wiki/Development-environment)
+* [How to write tests](testing)
 
 ## Organization info
 * [List of tasks and responsible partners](../wiki/List-of-tasks-and-responsible-partner)
