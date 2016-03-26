@@ -20,6 +20,6 @@ exports.isDatagridEmpty = function(test) {
 
 ### Run tests
 For run the tests simply type this command:
-```npm test```
+```npm test``` or ```grunt nodeunit```
 
 
