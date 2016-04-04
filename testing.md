@@ -20,6 +20,6 @@ describe("Testing gsc", function () {
 
 ### Run tests
 For run the tests simply type this command:
-```grunt jasmine```
+```grunt jasmine``` or  ```npm test```
 
 
