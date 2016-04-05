@@ -25,7 +25,18 @@ Test are available here https://github.com/GeoSmartCity-CIP/gsc-sos.js/tree/mast
 
 ## Examples
 
-On going
+``` javascript
+<!-- minified -->
+<script src="../gsc-sos/gsc-sos.min.js"></script>
+
+<!-- debug -->
+<script src="../gsc-sos/gsc-sos.debug.js"></script>
+```
+
+``` javascript
+var urlService = 'http://server:8080/sosws/service';
+var sos = new SOS({ url: urlService, bindingType: SOS.bindingType.XML });
+```
 
 ## Future Work
 
