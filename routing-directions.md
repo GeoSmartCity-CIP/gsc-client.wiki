@@ -5,9 +5,7 @@ In order to be compatible with the rest of the gsc-client library, JavaScript is
 ## Current Status
 This module is not yet developed.
 ## Dependencies
-This library depends on several leading javascripts libraries. There is a list below:
-* [jQuery](https://jquery.com/)
-* [OpenLayers](http://openlayers.org/)
+This library depends on several leading javascripts libraries. 
 
 ## Testing
 TO DO! Create unit test and a test page
