@@ -13,8 +13,19 @@ Module under development
 * [Bootstrap](http://bootstrap.com) for dialogue CSS classes
 
 ## Testing
-tbd
+* Testing is implemented using Jasmine for unit test
 
 ## Examples
-tbd
-
+````javascript
+    gsc.user.register('runarbe@gmail.com',
+    'runarbe2',
+    'pwd',
+    'pwd',
+    [
+        {
+            'organization': 1
+        }
+    ]).then(function(res) {
+     // do something
+    });
+````
