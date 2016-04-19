@@ -13,9 +13,3 @@ Work on this module is yet to start.
 ## Dependencies
 * [jQuery](https://jquery.com/) for AJAX requests
 * [OpenLayers](http://openlayers.org) for dialogue CSS classes
-
-## Testing
-tbd
-
-## Examples
-tbd
