@@ -16,7 +16,7 @@ The module is currently under development and testing.
 The testing is being implemented as unit tests using Qunit.
 
 ## Examples
-````
+````javascript
 // Invoking the geocoding engine, forward geocoding:
 // Promise|GeocodingResult gsc.geocode(String name) 
 var result = gsc.geocode('Brussels');
