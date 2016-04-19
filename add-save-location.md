@@ -14,9 +14,3 @@ Module under development
 * [jQuery](https://jquery.com/) for AJAX requests
 * [Bootstrap](http://bootstrap.com) for dialogue CSS classes
 * [PostgreSQL](http://postgresql.org) for geocoding data
-
-## Testing
-tbd
-
-## Examples
-tbd
