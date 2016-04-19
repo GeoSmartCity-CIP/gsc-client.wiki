@@ -1,5 +1,3 @@
-# Geocoding, location module
-
 This module implements library functions to geocode geographical names into coordinates as well as to reverse geocode coordinates into geographical names. The module relies on a web service to supply coordinates for matching names and for supplying names for specified coordinates.
 
 ## Technologies
