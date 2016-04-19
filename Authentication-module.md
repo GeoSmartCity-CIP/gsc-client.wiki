@@ -1,5 +1,3 @@
-# Authentication module
-
 The module implements a login widget for authenticating users. It also implements the underlying functions to login, logout and send a password reminder for a user. The library can be used to authenticate users programmatrically as well as interactively through the dialogue.
 
 ## Technologies
