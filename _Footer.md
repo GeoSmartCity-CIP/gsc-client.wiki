@@ -1,0 +1,1 @@
+The GeoSmartCity project is part-funded by the European Commission
