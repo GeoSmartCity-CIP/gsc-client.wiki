@@ -28,8 +28,12 @@ OpenLayers
 
 Client generated PDF using [jsPDF](https://parall.ax/products/jspdf) or [pdfmake](http://pdfmake.org/).
 
-
+## Issues
 We haven’t feedback still about that external objects (alphanumeric info results of a functionality)  the project collaborators would need add to the report
+
+## Overall Readiness
+40%
+
 ##Examples
 
 [Code](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html)
