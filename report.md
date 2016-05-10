@@ -38,12 +38,12 @@ We haven’t feedback still about that external objects (alphanumeric info resul
 
 ##Future Work
 
-Add external objects to reports like scale bars, title and logo…
+- Add external objects to reports like scale bars, title and logo…
 
-Add alphanumeric information
+- Add alphanumeric information
 
-Define margins, map position and map size
+- Define margins, map position and map size
 
-Add to github
+- Add to github
 
 Testing
