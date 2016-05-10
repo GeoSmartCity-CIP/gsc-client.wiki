@@ -17,11 +17,13 @@ A menu option in the Web viewer.
 
 This library depends on several leading javascript libraries. There is a list bellow.
 
+jQuery
+OpenLayers
+
 We want to use the featureInfo functionality of map for select which feature will comment. We need a callback or promise of this function.
 We don’t know where and how will write a new comment. Who develop the data access service and interface of this service?.
 
-jQuery
-OpenLayers
+
 
 
 ##Examples
