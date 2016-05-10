@@ -3,9 +3,13 @@ This module is part of enclosing gsc-client library and provides capabilities fo
 ## Technologies
 In order to be compatible with the rest of the gsc-client library, JavaScript is used as the base technology.
 ## Current Status
-This module is not yet developed.
+To be developed.
+
 ## Dependencies
 This library depends on several leading javascripts libraries. 
+
+## Overall Readiness
+10%
 
 ## Testing
 TO DO! Create unit test and a test page
