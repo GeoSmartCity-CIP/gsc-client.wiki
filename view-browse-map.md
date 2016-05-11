@@ -11,6 +11,11 @@ This module is not yet developed.
 This library depends on several leading javascript libraries. There is a list below.
 * [OpenLayers](http://openlayers.org/)
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 **TO DO!** Create unit test and a test page
 
