@@ -14,6 +14,11 @@ This library depends on several leading javascript libraries. There is a list be
 * [OpenLayers](http://openlayers.org/)
 * [zip.js](http://gildas-lormeau.github.io/zip.js/) _If zipping files before download will be required_
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 **TO DO!** Create unit test and a test page
 
