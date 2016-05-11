@@ -11,6 +11,11 @@ Module under development
 * [jQuery](https://jquery.com/) for AJAX requests
 * [Bootstrap](http://bootstrap.com) for dialogue css classes
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 tbd
 
