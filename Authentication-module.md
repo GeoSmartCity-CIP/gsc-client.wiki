@@ -10,6 +10,11 @@ Module under development
 * [jQuery](https://jquery.com/) for AJAX requests
 * [Bootstrap](http://bootstrap.com) for dialogue CSS classes
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 * Testing is implemented using Jasmine for unit test
 
