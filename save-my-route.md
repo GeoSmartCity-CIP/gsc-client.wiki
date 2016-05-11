@@ -12,6 +12,11 @@ The module is currently under development and testing.
 * [jQuery](https://jquery.com/) for AJAX requests
 * [Bootstrap](http://bootstrap.com) for dialogue CSS classes
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 The testing is implemented as unit tests using Qunit to verify the technical performance, operation of the service.
 
