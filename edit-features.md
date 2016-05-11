@@ -12,6 +12,11 @@ This library depends on several leading javascript libraries. There is a list be
 * [jQuery](https://jquery.com/)
 * [OpenLayers](http://openlayers.org/)
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 **TO DO!** Create unit test and a test page
 
