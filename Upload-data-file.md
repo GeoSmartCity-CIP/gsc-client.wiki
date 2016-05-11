@@ -13,6 +13,11 @@ This library depends on several leading javascript libraries. There is a list be
 * [OpenLayers](http://openlayers.org/)
 * [jszip](https://www.npmjs.com/package/jszip) _If uploading .zip will be required_
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 **TO DO!** Create unit test and a test page
 
