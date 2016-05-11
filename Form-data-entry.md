@@ -11,6 +11,11 @@ This module is under research.
 This library depends on several leading javascript libraries. There is a list below.
 * [jQuery](https://jquery.com/)
 
+## Issues
+
+## Overall Readiness
+?
+
 ## Testing
 **TO DO!** Create unit test and a test page
 
