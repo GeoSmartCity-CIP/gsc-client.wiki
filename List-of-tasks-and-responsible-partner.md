@@ -84,7 +84,7 @@
   
         <tr>
             <td>10</td>
-            <td><a href="accessible-map">Accessible map</a></td>
+            <td><a href="Accessible-map-module">Accessible map</a></td>
             <td>specific</td>
             <td>AVINET</td>
             <td>In progress</td>
