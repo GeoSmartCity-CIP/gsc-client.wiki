@@ -8,6 +8,8 @@ To be developed.
 ## Dependencies
 This library depends on several leading javascripts libraries. 
 
+## Issues
+
 ## Overall Readiness
 10%
 
