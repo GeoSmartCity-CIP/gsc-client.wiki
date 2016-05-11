@@ -59,7 +59,7 @@
 
         <tr>
             <td>7</td>
-            <td><a href="geocoding">Geocoding/locate</a></td>
+            <td><a href="Geocoding, location module">Geocoding/locate</a></td>
             <td>common</td>
             <td>AVINET</td>
             <td>In progress</td>
