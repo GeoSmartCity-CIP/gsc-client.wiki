@@ -12,8 +12,8 @@ The module is currently under development and testing.
 
 ## Issues
 
-## Overall Readiness
-?
+## Deadline
+end of May
 
 ## Testing
 The testing is being implemented as unit tests using Jasmine.
