@@ -13,8 +13,8 @@ This library depends on several leading javascript libraries. There is a list be
 
 ## Issues
 
-## Overall Readiness
-?
+## Deadline
+The first weak of June
 
 ## Testing
 **TO DO!** Create unit test and a test page
