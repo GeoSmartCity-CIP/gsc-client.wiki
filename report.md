@@ -34,6 +34,9 @@ We haven’t feedback still about that external objects (alphanumeric info resul
 ## Overall Readiness
 40%
 
+## Deadline
+End of May
+
 ##Examples
 
 [Code](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html)
