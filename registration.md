@@ -13,8 +13,8 @@ Module under development
 
 ## Issues
 
-## Overall Readiness
-?
+## Deadline
+30. 5. 2016
 
 ## Testing
 tbd
