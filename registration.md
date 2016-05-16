@@ -14,7 +14,7 @@ Module under development
 ## Issues
 
 ## Deadline
-30. 5. 2016
+end of May
 
 ## Testing
 tbd
