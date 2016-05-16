@@ -13,6 +13,9 @@ This library depends on several leading javascripts libraries.
 ## Overall Readiness
 10%
 
+## Deadline
+Mid of June
+
 ## Testing
 TO DO! Create unit test and a test page
 ## Examples
