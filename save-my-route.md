@@ -17,6 +17,9 @@ The module is currently under development and testing.
 ## Overall Readiness
 ?
 
+## Deadline
+Mid of June
+
 ## Testing
 The testing is implemented as unit tests using Qunit to verify the technical performance, operation of the service.
 
