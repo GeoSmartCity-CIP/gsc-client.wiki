@@ -12,8 +12,8 @@ Module under development
 
 ## Issues
 
-## Overall Readiness
-?
+## Deadline
+end of May
 
 ## Testing
 * Testing is implemented using Jasmine for unit test
