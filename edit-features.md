@@ -16,8 +16,8 @@ This library depends on several leading javascript libraries. There is a list be
 ## Issues
 Need a way to make connection with HUB (WFS-T) reusable
 
-## Overall Readiness
-?
+## Deadline
+Mid of June
 
 ## Testing
 **TO DO!** Create unit test and a test page
