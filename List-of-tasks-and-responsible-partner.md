@@ -14,7 +14,7 @@
             <td><a href="view-browse-map">View/browse map</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>In progress</td>
+            <td>100%</td>
         </tr>
 
         <tr>
@@ -22,7 +22,7 @@
             <td><a href="filter-on-attributes">Filter on attributes</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>In progress</td>  
+            <td>100%</td>  
         </tr>
 
         <tr>
@@ -30,7 +30,7 @@
             <td><a href="info-on-feature">Info on feature</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>In progress</td>
+            <td>100%</td>
         </tr>
 
         <tr>
@@ -38,7 +38,7 @@
             <td><a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>In progress</td>
+            <td>>In progress</td>
         </tr>
 
         <tr>
@@ -79,7 +79,7 @@
             <td><a href="comment-geo-feature">Comment geo-feature</a></td>
             <td>common</td>
             <td>TRACASA</td>
-            <td>In progress</td>
+            <td>30%</td>
         </tr>
   
         <tr>
@@ -95,7 +95,7 @@
             <td><a href="report">Report</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td>In progress</td>
+            <td>60%</td>
         </tr>
   
         <tr>
@@ -111,7 +111,7 @@
             <td><a href="routing-planner-results">View routing planner results</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td>In progress</td>
+            <td>10%</td>
         </tr>
   
         <tr>
@@ -119,7 +119,7 @@
             <td><a href="routing-directions">View routing directions</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td>In progress</td>
+            <td>10%</td>
         </tr>
 
         <tr>
@@ -168,7 +168,7 @@
             <td><a href="workflow-alert">Workflow alert/event</a></td>
             <td>specific</td>
             <td>INGRCZ</td>
-            <td>Solved, testing</td>
+            <td>100%</td>
         </tr>
 
         <tr>
