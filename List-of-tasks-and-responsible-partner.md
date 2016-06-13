@@ -38,7 +38,7 @@
             <td><a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>>In progress</td>
+            <td>In progress</td>
         </tr>
 
         <tr>
