@@ -19,7 +19,7 @@ This library depends on several leading javascript libraries. There is a list be
 Authentication and authorization
 
 ## Overall Readiness
-80%
+100%
 
 ## Testing
 TO DO! Create unit test and a test page
