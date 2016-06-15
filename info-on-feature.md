@@ -6,7 +6,7 @@ The user clicks on a feature in the map, the application will open a table with 
 In order to be compatible with the rest of the gsc-client library, JavaScript is used as the base technology. 
 
 ## Current Status
-This module is not yet developed.
+Ready for use.
 
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
