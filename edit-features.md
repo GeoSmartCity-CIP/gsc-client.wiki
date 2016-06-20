@@ -6,7 +6,10 @@ In order to be compatible with the rest of the gsc-client library, JavaScript is
 Feature will use OpenLayers as core for editing
 
 ## Current Status
-This module is under development. 40% done
+This module is under development. 80% done
+**DONE** Edit, add delete geometry through WFS-T (point, polygon, polyline)
+**TO DO!** UI, Editing parameters, testing, example
+
 
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
@@ -14,7 +17,7 @@ This library depends on several leading javascript libraries. There is a list be
 * [OpenLayers](http://openlayers.org/)
 
 ## Issues
-Need a way to make connection with HUB (WFS-T) reusable
+Main issue is changes in latest OpenLayers library, and part of feature need to be rewrite.
 
 ## Deadline
 Mid of June
