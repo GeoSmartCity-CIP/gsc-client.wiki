@@ -103,7 +103,7 @@
             <td><a href="edit-features">Edit features</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>In progress</td>
+            <td>70%</td>
         </tr>
   
         <tr>
@@ -151,7 +151,7 @@
             <td><a href="download-data-file">Download data file</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>In progress</td>
+            <td>In progress 40%</td>
         </tr>
 
         <tr>
