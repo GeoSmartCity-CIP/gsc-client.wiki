@@ -7,7 +7,7 @@ In order to be compatible with the rest of the gsc-client library, JavaScript is
 
 ##Current Status
 
-The module is at the moment in a development phase.
+A basic versión has been published.
 
 ##Interface
 
@@ -19,20 +19,21 @@ This library depends on several leading javascript libraries. There is a list be
 
 jQuery
 OpenLayers
+dust
 
 ## Issues
-We want to use the featureInfo functionality of map for select which feature will comment. We need a callback or promise of this function.
-**We don’t know where and how will write a new comment. Who develop the data access service and interface of this service?**.
+
+We don’t know where and how will write a new comment. Who develop the data access service and interface of this service? We assume do a asynchronous call to an URL defined in configutarion.
 
 ## Overall Readiness
-30%
+70%
 
 ## Deadline
 End of June
 
 ##Examples
 
-On going
+https://github.com/GeoSmartCity-CIP/gsc-client/blob/feature/comment_geofeature/examples/geocomment/index.html
 
 ##Future Work
 
