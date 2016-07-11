@@ -46,7 +46,7 @@
             <td><a href="registration">Self-registration</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>In progress</td>
+            <td>90% (documentation pending)</td>
         </tr>
 
         <tr>
@@ -54,7 +54,7 @@
             <td><a href="Authentication-module">Authentication</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>In progress</td>
+            <td>100% (completed)</td>
         </tr>
 
         <tr>
@@ -62,7 +62,7 @@
             <td><a href="Geocoding, location module">Geocoding/locate</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>In progress</td>
+            <td>90% (documentation pending)</td>
            
         </tr>
 
@@ -87,7 +87,7 @@
             <td><a href="Accessible-map-module">Accessible map</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>In progress</td>
+            <td>75%</td>
         </tr>
   
         <tr>
@@ -127,7 +127,7 @@
             <td><a href="save-my-route">Save my route</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>In progress</td>
+            <td>90% (documentation pending)</td>
         </tr>
 
         <tr>
@@ -135,7 +135,7 @@
             <td><a href="add-save-location">Add/save my location</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>In progress</td>
+            <td>90% (documentation pending)</td>
         </tr>
 
         <tr>
@@ -143,7 +143,7 @@
             <td><a href="multilingual">Multilingual</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>In progress</td>
+            <td>100% (solution = methodology as described on Wiki)</td>
         </tr>
 
         <tr>
