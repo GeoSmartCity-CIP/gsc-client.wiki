@@ -12,14 +12,6 @@ Module implemented, technical and user documentation to be added below
 * [jQuery](https://jquery.com/) for AJAX requests
 * [Bootstrap](http://bootstrap.com) for dialogue css classes
 
-## Issues
-
-## Deadline
-end of May
-
-## Testing
-tbd
-
 ## Examples
 ````HTML
 <!-- The following mark-up will define an element to contain the registration widget -->
