@@ -24,7 +24,16 @@ Module implemented, technical and user documentation to be added below
 
 ````JavaScript
 // The following will add the widget to the specified element on startup
+//
+// The widget will consist of HTML mark-up, utilizing bootstrap CSS classes and component definitions.
+//
+// The method accepts an optional config object, if this is omitted, specify null in it's place
+//
+// Valid options include:
+// 'bgColor': Background color of the widget
+// 'textColor': The color of text in the widget
+// ...
 jQuery("document").ready(function() {
-    gsc.User.RegistrationForm("#authForm", {color: "Blue"});
+    gsc.user.registrationWidget("#authForm", {});
 });
 ````
