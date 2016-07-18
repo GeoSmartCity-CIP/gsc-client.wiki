@@ -95,7 +95,7 @@
             <td><a href="report">Report</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td>60%</td>
+            <td>80%</td>
         </tr>
   
         <tr>
