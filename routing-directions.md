@@ -14,8 +14,8 @@ This library depends on several leading javascripts libraries.
 Mid of June
 
 ## Testing
-TO DO! Create unit test and a test page
+A test page has been created
+
 ## Examples
 TO DO! [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
-## Future Work
-Developing test cases and examples
+
