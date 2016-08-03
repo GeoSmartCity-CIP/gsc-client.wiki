@@ -111,7 +111,7 @@
             <td><a href="routing-planner-results">View routing planner results</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td>10%</td>
+            <td>100%</td>
         </tr>
   
         <tr>
@@ -119,7 +119,7 @@
             <td><a href="routing-directions">View routing directions</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td>10%</td>
+            <td>100%</td>
         </tr>
 
         <tr>
