@@ -11,7 +11,7 @@ This library depends on several leading javascripts libraries.
 ## Issues
 
 ## Overall Readiness
-10%
+100%
 
 ## Deadline
 Mid of June
