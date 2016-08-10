@@ -79,7 +79,7 @@
             <td><a href="comment-geo-feature">Comment geo-feature</a></td>
             <td>common</td>
             <td>TRACASA</td>
-            <td>70%</td>
+            <td>100%</td>
         </tr>
   
         <tr>
