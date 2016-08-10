@@ -26,7 +26,7 @@ dust
 We don’t know where and how will write a new comment. Who develop the data access service and interface of this service? We assume do a asynchronous call to an URL defined in configutarion.
 
 ## Overall Readiness
-70%
+100%
 
 ## Deadline
 End of June
