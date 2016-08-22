@@ -23,8 +23,8 @@ A menu option on the Web viewer will create the report
 
 This library depends on several leading javascript libraries. There is a list bellow.
 
-jQuery
-OpenLayers
+jQuery,
+OpenLayers 3.15 or upper
 
 Client generated PDF using [jsPDF](https://parall.ax/products/jspdf) or [pdfmake](http://pdfmake.org/).
 
