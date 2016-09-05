@@ -18,46 +18,49 @@ This library depends on several leading javascript libraries. There is a list be
 **TO DO!** Create unit test and a test page
 
 ## Examples
-`// Selectors for editing popup overlay`
-`var container = $('#popup');`
-`var content = $('#popup-content');`
-`var closer = $('#popup-closer');`
+```javascript
+// Selectors for editing popup overlay
+var container = $('#popup');
+var content = $('#popup-content');
+var closer = $('#popup-closer');
 
-`// Format of the GML`
-`var formatGML = new ol.format.GML({`
-    `featureNS: 'featureNS',`
-    `featureType: 'featureType',`
-    `srsName: 'EPSG:4326'`
-`});`
+// Format of the GML
+var formatGML = new ol.format.GML({
+    featureNS: 'featureNS',
+    featureType: 'featureType',
+    srsName: 'EPSG:4326'
+});
 
-`// Standard WFS layer with it's source`
-`var layerWFS = new ol.layer.Vector({`
-    `source: sourceWFS`
-`});`
+// Standard WFS layer with it's source
+var layerWFS = new ol.layer.Vector({
+    source: sourceWFS
+});
 
-`// OpenLayers 3 Map object`
-`var map = new ol.Map({`
-    `target: 'map',`
-    `controls: [],`
-    `interactions: [`
-        `new ol.interaction.MouseWheelZoom(),`
-        `new ol.interaction.DragPan()`
-    `],`
-    `layers: [`
-        `layerOSM,`
-        `layerWFS`
-    `],`
-    `view: new ol.View({`
-        `projection: 'EPSG:4326',`
-        `zoom: 14`
-    `})`
-`});`
+// OpanLayers 3 Map object
+var map = new ol.Map({
+    target: 'map',
+    controls: [],
+    interactions: [
+        new ol.interaction.MouseWheelZoom(),
+        new ol.interaction.DragPan()
+    ],
+    layers: [
+        layerOSM,
+        layerWFS
+    ],
+    view: new ol.View({
+        projection: 'EPSG:4326',
+        zoom: 14
+    })
+});
 
-`// Initialisation of the editFeatures, providing Selectors for popup and GUI buttons, ol.Map Object and url to WFS-T`
-`gsc.editFeatures.create(container, content, closer, '#mdl-button', map, url);`
-`// Adding new layer (and its GML format) in order to edit it.`
-`// Adding new layer will result in removing the old one.`
-`gsc.editFeatures.addLayer(layerWFS, formatGML);`
+// Initialisation of the editFeatures, providing Selectors for popup and GUI buttons, ol.Map Object and url to WFS-T
+gsc.editFeatures.create(container, content, closer, '#mdl-button', map, url);
+// Adding new layer (and its GML format) in order to edit it.
+// Adding new layer will result in removing the old one.
+gsc.editFeatures.addLayer(layerWFS, formatGML);
+```
+
 
 **TO DO!** [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
 
