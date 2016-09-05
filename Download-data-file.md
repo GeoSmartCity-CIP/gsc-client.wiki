@@ -6,7 +6,7 @@ In order to be compatible with the rest of the gsc-client library, JavaScript is
 OpenLayers is used to export selected box (CTRL + LMB) to diffrent output formats.
 
 ## Current Status
-This module is not yet developed.
+This module is 100% done.
 
 
 ## Dependencies
