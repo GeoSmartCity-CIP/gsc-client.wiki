@@ -62,7 +62,7 @@ gsc.editFeatures.addLayer(layerWFS, formatGML);
 ```
 
 
-**TO DO!** [an example page](http://hub.geosmartcity.eu/gsc-client/examples/index.html)
+[an example page](http://geobid.pl/geosmartcity/editing)
 
 ## Future Work
 * Example page on geosmartcity.eu website
