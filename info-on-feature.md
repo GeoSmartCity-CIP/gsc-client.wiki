@@ -5,7 +5,7 @@ GetFeatureInfo request of WMS is issued on the background to get available infor
 ## Dependencies
 This library depends on [OpenLayers 3](http://openlayers.org/)
 
-## Examples
+## Example
 Adding of the functionality is very easy---new event is added to an existing map, see below. In this case the event is registered for layer `reggio_emilia` and limit of maximum `50` features is set.
 
     gscMap.addInfoOnFeatureEvent('nodelist', 50, reggio_emilia);
