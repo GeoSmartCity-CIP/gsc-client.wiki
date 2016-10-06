@@ -1,12 +1,6 @@
 # Edit features
 The module provides the components to edit, delete and add new features (their attributes and geometry) through WFS-T.
 
-## Technologies
-This module depends on jQuery, Bootstrap, OpenLayers (3.16 or higher) and x-editable on client side. Running WFS-T is necessary.
-
-## Current Status
-This module is 100% done.
-
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
 * [jQuery](https://jquery.com/)
@@ -14,10 +8,11 @@ This library depends on several leading javascript libraries. There is a list be
 * [Bootstrap](https://getbootstrap.com/)
 * [X-editable](https://vitalets.github.io/x-editable/)
 
-## Testing
-**TO DO!** Create unit test and a test page
-
 ## Examples
+Several crucial points must be configured. The module requires link to WFS-T, where modified data is sent. Also GUI must be configured in order to be able to use feature functionalities. Finally, the edited layer must be added to `editFeature` module.
+
+If you want to use this module you need to provide link to your WFS-T, and configure GUI in order to use feature functionalities. Then you must manage the layer you want to edit by adding it to `editFeature` module.
+
 ```javascript
 // Selectors for editing popup overlay
 var container = $('#popup');
@@ -61,8 +56,4 @@ gsc.editFeatures.create(container, content, closer, '#mdl-button', map, url);
 gsc.editFeatures.addLayer(layerWFS, formatGML);
 ```
 
-
-[an example page](http://geobid.pl/geosmartcity/editing)
-
-## Future Work
-* Example page on geosmartcity.eu website
+Complete example can be found [here](http://geobid.pl/geosmartcity/editing).
