@@ -8,7 +8,7 @@ This library depends on several leading javascript libraries. There is a list be
 * [Bootstrap](https://getbootstrap.com/)
 * [X-editable](https://vitalets.github.io/x-editable/)
 
-## Examples
+## Example
 Several crucial points must be configured. The module requires link to WFS-T, where modified data is sent. Also GUI must be configured in order to be able to use feature functionalities. Finally, the edited layer must be added to `editFeature` module.
 
 If you want to use this module you need to provide link to your WFS-T, and configure GUI in order to use feature functionalities. Then you must manage the layer you want to edit by adding it to `editFeature` module.
