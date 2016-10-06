@@ -1,24 +1,16 @@
 This module implements library functions to geocode geographical names into coordinates as well as to reverse geocode coordinates into geographical names. The module relies on a web service to supply coordinates for matching names and for supplying names for specified coordinates.
 
-## Technologies
-Developed in JavaScript on the client-side - depending on running instance of GSC Hub
-
-## Current Status
-The module is currently under development and testing.
+## API
+API is available at GitHub [src/geocode/geocode.js](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/src/geocode/geocode.js).
 
 ## Dependencies
-* [jQuery](https://jquery.com/) for AJAX requests, deferred promises
-* [Bootstrap](http://bootstrap.com) for dialogue CSS classes
+The module depends on [jQuery](https://jquery.com/) and [Bootstrap](http://bootstrap.com) libraries on client side. The service also relies on an instance of the GSC Hub where the geocoding API is implemented as a web service. The web service end-point for this service is public and does not require any authentication.
 
-## Issues
+The module may be used independently of the rest of the GSC functionality.
 
-## Deadline
-end of May
+## Example
+Usage of the module is trivial; see the following listing. Either forward or reverse geocoding is applied depending on passed argument(s). Result, a `GeocodingResponse` object, wraps required information on successful request.
 
-## Testing
-The testing is being implemented as unit tests using Jasmine.
-
-## Examples
 ````javascript
 // Invoking the geocoding engine, forward geocoding:
 // Promise|GeocodingResult gsc.geocode(String name) 
