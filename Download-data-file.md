@@ -1,24 +1,15 @@
-# Download data file
-The module is part of enclosing gsc-client library and provides the components to download different layers viewed on the map in gml, kml, gpx, json and wkt files for use on desktop applications.
+# Download Data File
+The module is provides the components to download different layers viewed on the map in GML, KML, GPX, JSON and WKT files for use on desktop applications.
 
-## Technologies
-In order to be compatible with the rest of the gsc-client library, JavaScript is used as the base technology.
-OpenLayers is used to export selected box (CTRL + LMB) to diffrent output formats.
-
-## Current Status
-This module is 100% done.
-
+## API
+API is available at GitHub [src/download/download.js](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/src/download/download.js).
 
 ## Dependencies
-This library depends on several leading javascript libraries. There is a list below.
-* [jQuery](https://jquery.com/)
-* [OpenLayers](http://openlayers.org/)
-
-
-## Testing
-**TO DO!** Create unit test and a test page
+This library depends on [jQuery](https://jquery.com/) and [OpenLayers](http://openlayers.org/).
 
 ## Examples
+The following example demonstrates how to get map layer in required output format. Note that all available formats are fetched just for the purpose of demonstration.
+
 ```javascript
 // Configure source of the Vector Layer
 var vectorSource = new ol.source.Vector({
