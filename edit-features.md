@@ -1,12 +1,15 @@
 # Edit features
 The module provides the components to edit, delete and add new features (their attributes and geometry) through WFS-T.
 
+## API
+Full documentation and API is available on GitHub at [src/edit-features/edit-features.js](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/src/edit-features/edit-features.js).
+
 ## Dependencies
 This library depends on several leading javascript libraries. There is a list below.
-* [jQuery](https://jquery.com/)
-* [OpenLayers](http://openlayers.org/)
-* [Bootstrap](https://getbootstrap.com/)
-* [X-editable](https://vitalets.github.io/x-editable/)
+* [jQuery](https://jquery.com/),
+* [OpenLayers](http://openlayers.org/),
+* [Bootstrap](https://getbootstrap.com/),
+* [X-editable](https://vitalets.github.io/x-editable/).
 
 ## Example
 Several crucial points must be configured. The module requires link to WFS-T, where modified data is sent. Also GUI must be configured in order to be able to use feature functionalities. Finally, the edited layer must be added to `editFeature` module.
