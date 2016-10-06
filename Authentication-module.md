@@ -12,8 +12,9 @@ User accounts are isolated into groups so that the same web server can power man
 API is available at GitHub [src/user/user.js](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/src/user/user.js).
 
 ## Examples
-###Example 1
-User registration
+The following sections exemplify user registration, login, update and deletion, gradually. All of them implement Promise pattern, which enables to specify method then applying callbacks: the first called on success, the second on failure.
+
+###User registration
 
     gsc.user.register('runarbe@gmail.com', 'runarbe2', 'pwd', 'pwd', [{'organization': 1}])
         .then(function(res) {
@@ -27,24 +28,21 @@ User registration
             ...
         })
 
-###Example 2 
-User login
+###User login
 
     gsc.user.login('runarbe2', 'pwd')
         .then(function(res) {
             console.log(res.description);
             ...
 
-###Example 3
-User update
+###User update
 
     gsc.user.update(userId, 'runarbe@gmail.com', 'runarbe2', [{'organization': 1}])
         .then(function(res) {
             console.log(res.description);
             ...
 
-###Example 4
-User deletion
+###User deletion
 
     gsc.user.delete('runarbe2', 'pwd')
         .then(function(res) {
