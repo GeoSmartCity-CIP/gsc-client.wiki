@@ -47,9 +47,7 @@ The logo is on the upper right corner and the title is on top centre of report
             }]
        });
 
-Example of output produced by the module is in the next figures.
+Example of output produced by the module is in the next figure
+![](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report/report.png)
 
-
-[Code](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html)
-
-[View](http://htmlpreview.github.io/?https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report_example.html)
+The full code of the example can be found [here](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/report/index.html).
