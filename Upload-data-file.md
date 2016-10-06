@@ -1,27 +1,26 @@
-# Upload data file
-The module is part of enclosing gsc-client library and provides the components to upload shp (as zip containing shp shx and dbf), gml, kml and CityGML files and pass them to hub in order to calculate the building solar potential.
+# Upload Data File
+The module provides components to upload SHP (as ZIP file containing SHP, SHX and DBF), GML, KML and CityGML files, and pass them to the HUB in order to calculate the building solar potential. It needs server side to process uploaded file. 
 
-Feature need server side API to process upload file which address must be set up in `mod.uploadUrl` variable.
-`gsc.upload.fileSize` let you decide of maximum file size (which is checked before uploading)
+The HUB address must be set up by `mod.uploadUrl` variable. Maximum file size can be limited by value of variable `gsc.upload.fileSize` (the value is checked before upload starts).
 
 
-## Technologies
-In order to be compatible with the rest of the gsc-client library, JavaScript is used as the base technology. 
-
-## Current Status
-This module is done.
+## API
+API is available at GitHub [src/upload/upload.js](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/src/upload/upload.js).
 
 ## Dependencies
-This library depends on several leading javascript libraries. There is a list below.
-* [jQuery](https://jquery.com/)
-
-## Issues
-
-## Overall Readiness
-100%
-
-## Testing
-Tests provided
+This library depends on [jQuery](https://jquery.com/).
 
 ## Examples
-**DONE** link will be present after merging
+The following example shows form inside given div. When selected, user is prompted to pick a file to upload. When the user selects a file, it is uploaded to the HUB.
+
+    // Setup URL to the HUB
+    gsc.upload.uploadUrl = 'https://';
+    
+    // Div selector for upload form
+    var upload = = $('uploadDiv');
+    
+    // Creation of the upload form in the div
+    gsc.upload.uploadForm(upload);
+
+The above code produces a form, which may look like the one in the following figure.
+![](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/upload/upload.png)
