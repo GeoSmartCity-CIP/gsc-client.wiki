@@ -173,7 +173,7 @@
 
         <tr>
             <td>21</td>
-            <td><a href="gsc-sos.js">gsc-sos.js and client functionality</a></td>
+            <td><a href="gsc-sos.js">gsc-sos.js and Client Functionality</a></td>
             <td>specific</td>
             <td>TRACASA</td>
             <td><b>Solved, Testing</b></td>
