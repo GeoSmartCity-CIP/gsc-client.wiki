@@ -116,7 +116,7 @@
   
         <tr>
             <td>14</td>
-            <td><a href="routing-directions">View routing directions</a></td>
+            <td><a href="routing-directions">View Routing Directions</a></td>
             <td>specific</td>
             <td>EPSGR</td>
             <td>100%</td>
@@ -124,7 +124,7 @@
 
         <tr>
             <td>15</td>
-            <td><a href="save-my-route">Save my route</a></td>
+            <td><a href="save-my-route">Save My Route</a></td>
             <td>specific</td>
             <td>AVINET</td>
             <td>100%</td>
@@ -132,7 +132,7 @@
 
         <tr>
             <td>16</td>
-            <td><a href="add-save-location">Add-Save-my-Location</a></td>
+            <td><a href="Add-Save-my-Location">Add/Save My Location</a></td>
             <td>specific</td>
             <td>AVINET</td>
             <td>100%</td>
@@ -148,7 +148,7 @@
 
         <tr>
             <td>18</td>
-            <td><a href="download-data-file">Download data file</a></td>
+            <td><a href="download-data-file">Download Data File</a></td>
             <td>specific</td>
             <td>GEOBID</td>
             <td>100%</td>
@@ -156,7 +156,7 @@
 
         <tr>
             <td>19</td>
-            <td><a href="upload-data-file">Upload data file</a></td>
+            <td><a href="upload-data-file">Upload Data File</a></td>
             <td>specific</td>
             <td>GEOBID</td>
             <td>100%</td>
@@ -165,7 +165,7 @@
 
         <tr>
             <td>20</td>
-            <td><a href="workflow-alert">Workflow alert/event</a></td>
+            <td><a href="workflow-alert">Workflow Alert/event</a></td>
             <td>specific</td>
             <td>INGRCZ</td>
             <td>100%</td>
