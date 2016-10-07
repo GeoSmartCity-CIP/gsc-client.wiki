@@ -2,28 +2,76 @@
 
 This module enables a user to save a route returned by the routing service to the users profile. It relies on a running instance of the GSC data catalogue for persistent data storage. The route is serialized to a GeoJSON string and is stored linked to a registerred user account on a remote server.
 
-## Technologies
-Developed in JavaScript relying on a running instance of GSC data catalogue web services.
-
-## Current Status
-The module is currently under development and testing.
+## API
+The API is available at GitHub in the file [src/routing/routing.js](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/src/routing/routing.js).
 
 ## Dependencies
-* [jQuery](https://jquery.com/) for AJAX requests
-* [Bootstrap](http://bootstrap.com) for dialogue CSS classes
-
-## Issues
-
-## Overall Readiness
-?
-
-## Deadline
-Mid of June
-
-## Testing
-The testing is implemented as unit tests using Qunit to verify the technical performance, operation of the service.
+The save route functionality relies on [jQuery](https://jquery.com/), [Bootstrap](http://bootstrap.com) and a running instance of the GSC Datacatalogue for persistent storage.
 
 ## Examples
+### Save a route
+````
+gsc.user.login() // All requests must take place inside a valid user session
+     .then(function(success)) {
+         var r = new gsc.routing.Route();
+         gsc.routing.addRoute(r)
+             .then(function(routeResponse) {
+                 var addedRoute = routeResponse.data;
+                 // Do something with the saved route
+             }, function(err) {
+                 // Could not save the route
+                 console.debug('Could not save route: ' + err);
+             });
+     }, function(err) {
+         // Could not login user
+         console.debug('Could not authenticate user: ' + err);
+     );
+````
+
+### Retrieve a list of routes
+````
+gsc.routing,getRouteList() // Load the existing routes
+     .then(function(routeList) {
+     
+         // Pick a route to remove, must check if list has elements...
+         var routeToRemove = routeList[0];
+         
+         gsc.routing.removeRoute(routeToRemove)
+             .then(function(removeRouteResponse) {
+                 var removedRoute = removeRouteResponse.data;
+                 // Do something with the removed route
+             }, function(err) {
+                 // Handle error
+                 console.debug('An error occurred while removing route: ' + err);
+             });
+     }, function(err) {
+         // Handle error
+         console.debug('User authentication failed: ' + err);
+     });
+````
+
+### Remove a saved route
+````
+gsc.routing,getRouteList() // Load the existing routes
+     .then(function(routeList) {
+     
+         // Pick a route to remove, must check if list has elements...
+         var routeToRemove = routeList[0];
+         
+         gsc.routing.removeRoute(routeToRemove)
+             .then(function(removeRouteResponse) {
+                 var removedRoute = removeRouteResponse.data;
+                 // Do something with the removed route
+             }, function(err) {
+                 // Handle error
+                 console.debug('An error occurred while removing route: ' + err);
+             });
+     }, function(err) {
+         // Handle error
+         console.debug('User authentication failed: ' + err);
+     });
+````
+<!--
 ````
 // Specification of the Route object
 {
@@ -64,3 +112,4 @@ var routes = gsc.getRoutes(); // Returns a response object where the data object
 var route = gsc.getRoute(1); // Returns a response object where the data object is an array of complete route objects
 
 ````
+-->
