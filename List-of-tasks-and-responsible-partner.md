@@ -11,7 +11,7 @@
 
         <tr>
             <td>1</rd>
-            <td><a href="view-browse-map">View/browse map</a></td>
+            <td><a href="view-browse-map">View/Browse Map</a></td>
             <td>common</td>
             <td>SINERGIS</td>
             <td>100%</td>
@@ -19,7 +19,7 @@
 
         <tr>
             <td>2</td>
-            <td><a href="filter-on-attributes">Filter on attributes</a></td>
+            <td><a href="filter-on-attributes">Filter on Attributes</a></td>
             <td>common</td>
             <td>SINERGIS</td>
             <td>100%</td>  
@@ -27,7 +27,7 @@
 
         <tr>
             <td>3</td>
-            <td><a href="info-on-feature">Info on feature</a></td>
+            <td><a href="info-on-feature">Info on Feature</a></td>
             <td>common</td>
             <td>SINERGIS</td>
             <td>100%</td>
@@ -59,7 +59,7 @@
 
         <tr>
             <td>7</td>
-            <td><a href="Geocoding, location module">Geocoding/locate</a></td>
+            <td><a href="Geocoding, location module">Geocoding/Locate</a></td>
             <td>common</td>
             <td>AVINET</td>
             <td>100%</td>
@@ -76,7 +76,7 @@
 
         <tr>
             <td>9</td>
-            <td><a href="comment-geo-feature">Comment geo-feature</a></td>
+            <td><a href="comment-geo-feature">Comment Geo-feature</a></td>
             <td>common</td>
             <td>TRACASA</td>
             <td>100%</td>
