@@ -46,7 +46,7 @@
             <td><a href="registration">Self-registration</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>90% (docs pending)</td>
+            <td>100%</td>
         </tr>
 
         <tr>
@@ -62,7 +62,7 @@
             <td><a href="Geocoding, location module">Geocoding/locate</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>90%</td>
+            <td>100%</td>
            
         </tr>
 
@@ -71,7 +71,7 @@
             <td><a href="form-data-entry">Form data entry (box, icons, slider)</a></td>
             <td>common</td>
             <td>GEOBID</td>
-            <td>In progress</td>
+            <td>???</td>
         </tr>
 
         <tr>
@@ -87,7 +87,7 @@
             <td><a href="Accessible-map-module">Accessible map</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>75%</td>
+            <td>???</td>
         </tr>
   
         <tr>
@@ -127,15 +127,15 @@
             <td><a href="save-my-route">Save my route</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>90% (docs pending)</td>
+            <td>100%</td>
         </tr>
 
         <tr>
             <td>16</td>
-            <td><a href="add-save-location">Add/save my location</a></td>
+            <td><a href="add-save-location">Add-Save-my-Location</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>90% (docs pending)</td>
+            <td>100%</td>
         </tr>
 
         <tr>
