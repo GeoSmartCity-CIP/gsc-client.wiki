@@ -2,11 +2,8 @@
 
 The module implements a dialog widget for registering new users and edit the profiles of existing users. It also implements the underlying functions to create/edit a user. The library can be used to create users programmatrically as well as interactively through the dialogue.
 
-## Technologies
-Developed in JavaScript with minimal underlying dependencies
-
-## Current Status
-Module implemented, technical and user documentation to be added below
+## API
+The API is available at GitHub in the file [src/user/user.js](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/src/user/user.js).
 
 ## Dependencies
 * [jQuery](https://jquery.com/) for AJAX requests
