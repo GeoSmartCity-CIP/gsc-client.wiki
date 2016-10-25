@@ -33,13 +33,13 @@
             <td>100%</td>
         </tr>
 
-        <tr>
+        <!--<tr>
             <td>4</td>
             <td><a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a></td>
             <td>common</td>
             <td>SINERGIS</td>
             <td>Used by a pilot?</td>
-        </tr>
+        </tr>-->
 
         <tr>
             <td>5</td>
@@ -66,13 +66,13 @@
            
         </tr>
 
-        <tr>
+        <!--<tr>
             <td>8</td>
             <td><a href="form-data-entry">Form data entry (box, icons, slider)</a></td>
             <td>common</td>
             <td>GEOBID</td>
             <td>???</td>
-        </tr>
+        </tr>-->
 
         <tr>
             <td>9</td>
@@ -82,13 +82,13 @@
             <td>100%</td>
         </tr>
   
-        <tr>
+        <!--<tr>
             <td>10</td>
             <td><a href="Accessible-map-module">Accessible map</a></td>
             <td>specific</td>
             <td>AVINET</td>
             <td>???</td>
-        </tr>
+        </tr>-->
   
         <tr>
             <td>11</td>
@@ -176,7 +176,7 @@
             <td><a href="gsc-sos.js">gsc-sos.js and Client Functionality</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td><b>Solved, Testing</b></td>
+            <td>100%</td>
         </tr>
         <tr>
             <td>22</td>
