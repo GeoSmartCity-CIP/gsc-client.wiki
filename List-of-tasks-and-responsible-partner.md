@@ -178,13 +178,13 @@
             <td>TRACASA</td>
             <td>100%</td>
         </tr>
-        <tr>
+        <!--<tr>
             <td>22</td>
             <td><a href="LayerSwitcherControl">LayerSwitcher control linked to DataCatalogue</a></td>
             <td>Common (New task for consideration)</td>
             <td>Not assigned</td>
             <td>In progress</td>
-        </tr>
+        </tr>-->
     </tbody>
 </table>
 
