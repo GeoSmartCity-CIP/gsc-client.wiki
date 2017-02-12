@@ -1,3 +1,9 @@
+A simple interface to the most commonly used capabilities of the GSC platform is implemented as a lightweight JavaScript library, suitable for rapid application development using HTML5 and JavaScript as development technologies.
+
+gsc.js is a productivity library for rapid spatial web application development. The library builds on jQuery, OpenLayers3 and invokes methods from an instance of the GeoSmartCity Hub.
+
+Implementation of the library is split into modules to support reusability of code among client applications as much as possible. The following modules were identified:
+
 <table>
     <tbody>
         <tr>
@@ -188,26 +194,26 @@
     </tbody>
 </table>
 
-# Macrofunctions and the pilots
+The following table shows which pilots use particular modules
 
-| Module                       | Reggio | Turku | Mar ousi | Gir ona | Fland ers | Oerias | Ruda Śl. | SUM |
+| Module                       | Reggio | Turku | Marousi | Girona | Flanders | Oerias | Ruda Śl. | SUM |
 |------------------------------|--------|-------|----------|--------|----------|--------|---------|-----|
-| View/browse map              | 1      | 1     | 1        | 1      | 1        | 1      | 1       | 7   |
-| Accessible map               |        |       | 1        |        |          |        |         | 1   |
-| Filter on attributes         | 1      | 1     | 1        |        |          |        | 1       | 4   |
-| Info on feature              | 1      |       | 1        |        |          | 1      | 1       | 4   |
-| Dashboard / stats            | 1      |       | 1        |        |          | 1      | 1       | 4   |
-| Report                       | 1      |       | 1        |        |          | 1      |         | 3   |
-| Self registration            |        | 1     | 1        |        |          |        | 1       | 3   |
-| Authentication               |        | 1     | 1        | 1      | 1        | 1      | 1       | 6   |
-| Form data entry              |        | 1     | 1        |        | 1        | 1      | 1       | 5   |
-| Edit features                |        |       | 1        | 1      |          | 1      | 1       | 4   |
-| Geocoding locate             |        | 1     | 1        | 1      | 1        | 1      |         | 5   |
-| View routing planner results |        | 1     |          | 1      |          |        |         | 2   |
-| Save my route                |        | 1     |          | 1      |          |        |         | 2   |
-| Add save my location         |        |       |          |        |          | 1      |         | 1   |
-| Comment geo feature          |        |       | 1        | 1      | 1        |        | 1       | 4   |
-| Multilingual                 |        | 1     | 1        |        |          |        |         | 2   |
-| Download data file           |        |       | 1        |        |          |        |         | 1   |
-| Upload data file             |        |       |          |        |          | 1      |         | 1   |
-| Workflow alert/event         |        |       |          |        | 1        | 1      |         | 2   |
+| View/browse map              | x      | x     | x        | x      | x        | x      | x       | 7   |
+| Accessible map               |        |       | x        |        |          |        |         | 1   |
+| Filter on attributes         | x      | x     | x        |        |          |        | x       | 4   |
+| Info on feature              | x      |       | x        |        |          | x      | x       | 4   |
+| Dashboard / stats            | x      |       | x        |        |          | x      | x       | 4   |
+| Report                       | x      |       | x        |        |          | x      |         | 3   |
+| Self registration            |        | x     | x        |        |          |        | x       | 3   |
+| Authentication               |        | x     | x        | x      | x        | x      | x       | 6   |
+| Form data entry              |        | x     | x        |        | x        | x      | x       | 5   |
+| Edit features                |        |       | x        | x      |          | x      | x       | 4   |
+| Geocoding locate             |        | x     | x        | x      | x        | x      |         | 5   |
+| View routing planner results |        | x     |          | x      |          |        |         | 2   |
+| Save my route                |        | x     |          | x      |          |        |         | 2   |
+| Add save my location         |        |       |          |        |          | x      |         | 1   |
+| Comment geo feature          |        |       | x        | x      | x        |        | x       | 4   |
+| Multilingual                 |        | x     | x        |        |          |        |         | 2   |
+| Download data file           |        |       | x        |        |          |        |         | 1   |
+| Upload data file             |        |       |          |        |          | x      |         | 1   |
+| Workflow alert/event         |        |       |          |        | x        | x      |         | 2   |
