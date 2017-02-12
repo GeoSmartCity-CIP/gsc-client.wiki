@@ -34,3 +34,5 @@ jQuery("document").ready(function() {
     gsc.user.registrationWidget("#authForm", {});
 });
 ````
+
+Example of user registration can be found in [registerUser.html](../blob/develop/examples/auth/registerUser.html).
