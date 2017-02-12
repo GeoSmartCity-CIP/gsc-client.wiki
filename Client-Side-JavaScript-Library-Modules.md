@@ -1,7 +1,3 @@
-A simple interface to the most commonly used capabilities of the GSC platform is implemented as a lightweight JavaScript library, suitable for rapid application development using HTML5 and JavaScript as development technologies.
-
-gsc.js is a productivity library for rapid spatial web application development. The library builds on jQuery, OpenLayers3 and invokes methods from an instance of the GeoSmartCity Hub.
-
 Implementation of the library is split into modules to support reusability of code among client applications as much as possible. The following modules were identified:
 
 <table>
