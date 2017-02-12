@@ -10,5 +10,4 @@ Adding of the functionality is very easy---new event is added to an existing map
 
     gscMap.addInfoOnFeatureEvent('nodelist', 50, reggio_emilia);
 
-NOT WORKING
 This example show a map with info functionality: [infoonfeature.js](../blob/develop/examples/map/infoonfeature.js).
