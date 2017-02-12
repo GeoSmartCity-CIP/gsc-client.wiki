@@ -21,5 +21,4 @@ This is the basic functionality of the geo-comment component. Is necessary to de
            url:"service/"
     });
 
-
-https://github.com/GeoSmartCity-CIP/gsc-client/blob/feature/comment_geofeature/examples/geocomment/index.html
+Example code can be found [here](https://github.com/GeoSmartCity-CIP/gsc-client/blob/feature/comment_geofeature/examples/geocomment/index.html).
