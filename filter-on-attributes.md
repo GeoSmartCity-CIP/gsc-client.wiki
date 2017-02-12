@@ -20,7 +20,7 @@ The following example extends View/Brows Map example by CQL condition limiting d
     // Display only elements with id = 400
     gscMap.filterOnAttributes('cql', 'ID = 400');
 
-[GSC client example code](blob/develop/examples/map/filterOnAttributes.js).
+[GSC client example code](../../blob/develop/examples/map/filterOnAttributes.js).
 
 <!-- NOT WORKING
 Filter features of a layer on a selected parameter. Will use filters elements.
