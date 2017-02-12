@@ -2,7 +2,7 @@
     <tbody>
         <tr>
             <th>#</th>
-            <th>Task</th>
+            <th>Module</th>
             <th>Type</th>
             <th>Responsibility</th>
             <th>Status</th>
@@ -190,7 +190,7 @@
 
 # Macrofunctions and the pilots
 
-| macrofunction                | Reggio | Turku | Mar ousi | Gir ona | Fland ers | Oerias | Ruda Śl | SUM |
+| Module                       | Reggio | Turku | Mar ousi | Gir ona | Fland ers | Oerias | Ruda Śl. | SUM |
 |------------------------------|--------|-------|----------|--------|----------|--------|---------|-----|
 | View/browse map              | 1      | 1     | 1        | 1      | 1        | 1      | 1       | 7   |
 | Accessible map               |        |       | 1        |        |          |        |         | 1   |
