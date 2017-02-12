@@ -24,3 +24,5 @@ The following example shows form inside given div. When selected, user is prompt
 
 The above code produces a form, which may look like the one in the following figure.
 ![](https://github.com/GeoSmartCity-CIP/gsc-client/blob/develop/examples/upload/upload.png)
+
+Full code of the example can be found [here](../blob/develop/examples/upload/index.html).
