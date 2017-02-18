@@ -6,100 +6,74 @@ Implementation of the library is split into modules to support reusability of co
             <th>Module</th>
             <th>Type</th>
             <th>Responsibility</th>
-            <th>Status</th>
-
         </tr>
-
         <tr>
             <td><a href="view-browse-map">View/Browse Map</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>100%</td>
         </tr>
-
         <tr>
             <td><a href="filter-on-attributes">Filter on Attributes</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>100%</td>  
         </tr>
-
         <tr>
             <td><a href="info-on-feature">Info on Feature</a></td>
             <td>common</td>
             <td>SINERGIS</td>
-            <td>100%</td>
         </tr>
-
         <!--<tr>
             <td><a href="dashboard-stat">Dashboard / stats at (sub)municipal level</a></td>
             <td>common</td>
             <td>SINERGIS</td>
             <td>Used by a pilot?</td>
         </tr>-->
-
         <tr>
             <td><a href="registration">Self-registration</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>100%</td>
         </tr>
-
         <tr>
             <td><a href="Authentication-module">Authentication</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>100%</td>
         </tr>
-
         <tr>
             <td><a href="Geocoding, location module">Geocoding/Locate</a></td>
             <td>common</td>
             <td>AVINET</td>
-            <td>100%</td>
-           
         </tr>
-
         <!--<tr>
             <td><a href="form-data-entry">Form data entry (box, icons, slider)</a></td>
             <td>common</td>
             <td>GEOBID</td>
             <td>???</td>
         </tr>-->
-
         <tr>
             <td><a href="comment-geo-feature">Comment Geo-feature</a></td>
             <td>common</td>
             <td>TRACASA</td>
-            <td>100%</td>
         </tr>
-  
-        <!--<tr>
+          <!--<tr>
             <td><a href="Accessible-map-module">Accessible map</a></td>
             <td>specific</td>
             <td>AVINET</td>
             <td>???</td>
         </tr>-->
-  
-        <tr>
+         <tr>
             <td><a href="report">Report</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td>100%</td>
         </tr>
-  
-        <tr>
+         <tr>
             <td><a href="edit-features">Edit features</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>100%</td>
         </tr>
-  
-        <tr>
+          <tr>
             <td><a href="routing-planner-results">View routing planner results</a></td>
             <td>specific</td>
             <td>EPSGR</td>
-            <td>100%</td>
         </tr>
   
 <!--        <tr>
@@ -113,50 +87,38 @@ Implementation of the library is split into modules to support reusability of co
             <td><a href="save-my-route">Save My Route</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>100%</td>
         </tr>
 
         <tr>
             <td><a href="Add-Save-my-Location">Add/Save My Location</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>100%</td>
         </tr>
 
         <tr>
             <td><a href="multilingual">Multilingual</a></td>
             <td>specific</td>
             <td>AVINET</td>
-            <td>100%</td>
         </tr>
-
         <tr>
             <td><a href="download-data-file">Download Data File</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>100%</td>
         </tr>
-
         <tr>
             <td><a href="upload-data-file">Upload Data File</a></td>
             <td>specific</td>
             <td>GEOBID</td>
-            <td>100%</td>
         </tr>
-
-
         <tr>
             <td><a href="workflow-alert">Workflow Alert/event</a></td>
             <td>specific</td>
             <td>INGRCZ</td>
-            <td>100%</td>
         </tr>
-
         <tr>
             <td><a href="gsc-sos.js">gsc-sos.js and Client Functionality</a></td>
             <td>specific</td>
             <td>TRACASA</td>
-            <td>100%</td>
         </tr>
         <!--<tr>
             <td><a href="LayerSwitcherControl">LayerSwitcher control linked to DataCatalogue</a></td>
