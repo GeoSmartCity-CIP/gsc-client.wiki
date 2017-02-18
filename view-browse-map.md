@@ -34,5 +34,5 @@ Typical application of the module is exemplified in Listing 1. It creates a map 
 
 Additional examples can be found at
 * [Openlayers example page](http://openlayers.org/en/v3.14.2/examples/localized-openstreetmap.html?q=osm)
-* [GSC client example page](../../blob/develop/examples/map/map.js)
+* [GSC client example page](../blob/develop/examples/map/map.js)
 <!--* [GSC client example page](http://hub.geosmartcity.eu/gsc-client/examples/viewbrowsermap.html)-->
