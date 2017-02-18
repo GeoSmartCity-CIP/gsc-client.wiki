@@ -2,8 +2,7 @@ The following list references examples of suggested usage of particular modules:
 
 * [View/browse map](view-browse-map#examples)<br/>
 * [Filter on attributes](filter-on-attributes#example)<br/>
-* [Info on feature](info-on-feature#examples)<br/>
-* [Dashboard](dashboard-stat#examples)
+* [Info on feature](info-on-feature#example)<br/>
 * [Self registration](registration#examples)<br/>
 * [Authentication](Authentication-module#examples)
 * [Geocoding/locate](Geocoding, location module#examples)
