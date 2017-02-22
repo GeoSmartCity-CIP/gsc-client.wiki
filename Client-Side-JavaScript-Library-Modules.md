@@ -135,19 +135,19 @@ The following table shows which pilots use particular modules
 |------------------------------|--------|-------|----------|--------|----------|--------|---------|-----|
 | View/browse map              | x      | x     | x        | x      | x        | x      | x       | 7   |
 | Accessible map               |        |       | x        |        |          |        |         | 1   |
-| Filter on attributes         | x      | x     | x        |        |          |        | x       | 4   |
+| Filter on attributes         | x      | x     | x        |        |          |        |         | 3   |
 | Info on feature              | x      |       | x        |        |          | x      | x       | 4   |
-| Dashboard / stats            | x      |       | x        |        |          | x      | x       | 4   |
+| Dashboard / stats            | x      |       | x        |        |          | x      |         | 3   |
 | Report                       | x      |       | x        |        |          | x      |         | 3   |
-| Self registration            |        | x     | x        |        |          |        | x       | 3   |
-| Authentication               |        | x     | x        | x      | x        | x      | x       | 6   |
+| Self registration            |        | x     | x        |        |          |        |         | 2   |
+| Authentication               |        | x     | x        | x      | x        | x      |         | 5   |
 | Form data entry              |        | x     | x        |        | x        | x      | x       | 5   |
 | Edit features                |        |       | x        | x      |          | x      | x       | 4   |
 | Geocoding locate             |        | x     | x        | x      | x        | x      |         | 5   |
 | View routing planner results |        | x     |          | x      |          |        |         | 2   |
 | Save my route                |        | x     |          | x      |          |        |         | 2   |
 | Add save my location         |        |       |          |        |          | x      |         | 1   |
-| Comment geo feature          |        |       | x        | x      | x        |        | x       | 4   |
+| Comment geo feature          |        |       | x        | x      | x        |        |         | 3   |
 | Multilingual                 |        | x     | x        |        |          |        |         | 2   |
 | Download data file           |        |       | x        |        |          |        |         | 1   |
 | Upload data file             |        |       |          |        |          | x      |         | 1   |
